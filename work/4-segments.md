@@ -54,7 +54,8 @@
 
 **Sự kiện còn thiếu:**
 - **Kết quả câu kiểm tra theo người × câu × lần thử** (chọn đáp án nào, đúng hay sai, thời điểm). Giao diện app có màn "Năng lực theo phần", "Độ chính xác" và "Checkpoint", nhưng bản xuất data không có. Hiện chỉ suy ngược được qua cột `dang_lam_bai` khi người học nhắn tin trong lúc làm bài (219 tin, trong đó 145 tin "đã làm"). Thiếu sự kiện này nên không đo được "hiểu bài".
-- **Phản hồi của người học trên từng câu trả lời AI** (hữu ích / chưa hiểu), để không phải dựa vào việc người học hỏi lại mới biết AI trả lời chưa trúng.
+- **Phản hồi của người học trên từng câu trả lời AI** (hữu ích / chưa hiểu), để không phải dựa vào việc người học hỏi lại mới biết AI trả lời chưa trúng. Khi dùng thử app ngày 03/12, ngay dưới nhận xét của Snoop trong Sổ hiểu bài có câu hỏi "Nhận xét này có giúp bạn hiểu rõ hơn không? Có / Một chút / Không". Khung chat cũng có nút "Thả icon" trên từng câu trả lời. Nhưng `08_notebook_events.csv` chỉ có 8 loại `su_kien` và không loại nào ghi câu trả lời này, còn `05_tutor_chat.csv` không có cột nào ghi việc thả icon. Tức là app đã thu phản hồi nhưng bản xuất data bỏ mất.
+- **Video tự dừng khi người học nhắn tin**: lúc dùng thử, gửi câu hỏi cho Snoop hay bấm trả lời bạn học AI đều làm bài giảng dừng và không tự phát lại. Data không có sự kiện tạm dừng hay phát lại gắn với tin nhắn, nên chưa đo được việc này góp bao nhiêu vào 57,5% cặp người × video chưa xem hết (2.836/4.931).
 - **Phân loại lời bạn học AI & sự kiện "nhìn thấy / tắt / bỏ qua bạn học AI"**: file `06_ai_classmate_messages.csv` có ghi `16.343` lượt bạn học AI xuất hiện (gồm `9.359` lượt có `loi_ai_ma`, nối được với `159` lượt `dang_tra_loi_loi_ai_ma` ở file `05`), nhưng **không gắn loại lời nói** (câu hỏi ngược chờ trả lời hay chỉ là lời chêm/nhận xét thụ động) và **không có sự kiện người học nhìn thấy, tắt hay bỏ qua**. Vì vậy không tính được tỷ lệ phản hồi chính xác trên riêng các lượt bạn học AI hỏi ngược.
 
 ## Trả lời sếp (Bước 3)

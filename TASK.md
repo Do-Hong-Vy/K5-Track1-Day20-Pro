@@ -43,12 +43,12 @@
 
 ## 2. Nguyên tắc sống còn (Public Repo & Data Privacy)
 
-- [ ] **Không sửa hay thêm file trong `data/`**, ngoại lệ duy nhất là điền nhãn trên `data/hand_label_sheet.csv` (và không chép chữ tin nhắn của `hand_label_sheet.csv` sang `work/3-labeling/hand-labels.csv`).
-- [ ] **Không chép chữ dài của người học** vào bất kỳ file nào trong `work/` hay `work/dashboard/`: `labels.csv` chỉ chứa `ma_tin` và nhãn; mọi trích dẫn minh họa trong insight phải **dưới 20 chữ** và dẫn bằng mã tin (`T…`).
-- [ ] **Không tìm cách đoán danh tính người học**, không ghi chi tiết khiến người khác nhận ra người học.
-- [ ] **Dashboard nguồn** (`.xlsx`, `.html`, hoặc Google Sheets / Looker Studio bật quyền xem) **chỉ chứa bảng đã tổng hợp**, tuyệt đối không dán data gốc hay nội dung chat/sổ của người học.
-- [ ] **Bản xuất data ngày 30/11/2026** cũ hơn app hiện tại: nếu thấy tính năng trên app mà data không có (chuỗi ngày học, ghi chú tự do trong sổ…) thì ghi nhận lại như một phát hiện.
-- [ ] **Dùng AI có trách nhiệm:** Dùng chế độ không lấy dữ liệu để huấn luyện khi đưa log cho AI; ghi ngay vào `work/AI_SUPPORT_LOG.md` sau mỗi chặng (dùng gì, AI sai/hời hợt gì, nhóm sửa/quyết lại gì).
+- [x] **Không sửa hay thêm file trong `data/`**, ngoại lệ duy nhất là điền nhãn trên `data/hand_label_sheet.csv` (và không chép chữ tin nhắn của `hand_label_sheet.csv` sang `work/3-labeling/hand-labels.csv`).
+- [x] **Không chép chữ dài của người học** vào bất kỳ file nào trong `work/` hay `work/dashboard/`: `labels.csv` chỉ chứa `ma_tin` và nhãn; mọi trích dẫn minh họa trong insight phải **dưới 20 chữ** và dẫn bằng mã tin (`T…`).
+- [x] **Không tìm cách đoán danh tính người học**, không ghi chi tiết khiến người khác nhận ra người học.
+- [x] **Dashboard nguồn** (`.xlsx`, `.html`, hoặc Google Sheets / Looker Studio bật quyền xem) **chỉ chứa bảng đã tổng hợp**, tuyệt đối không dán data gốc hay nội dung chat/sổ của người học.
+- [x] **Bản xuất data ngày 30/11/2026** cũ hơn app hiện tại: nếu thấy tính năng trên app mà data không có (chuỗi ngày học, ghi chú tự do trong sổ…) thì ghi nhận lại như một phát hiện.
+- [x] **Dùng AI có trách nhiệm:** Dùng chế độ không lấy dữ liệu để huấn luyện khi đưa log cho AI; ghi ngay vào `work/AI_SUPPORT_LOG.md` sau mỗi chặng (dùng gì, AI sai/hời hợt gì, nhóm sửa/quyết lại gì).
 
 ---
 
@@ -71,13 +71,13 @@
 **Đích:** `work/1-product.md`, `work/img/snoop-1.png`
 
 #### Bước 1 · Dùng thử app & Đọc dấu vết
-- [ ] **Cả hai (làm độc lập trên `https://preclass-online.com/` bằng tài khoản riêng):**
-  - [ ] Vào **Lớp học AI**, chọn 1 module bất kỳ, xem video ít nhất 3 phút.
-  - [ ] Trả lời 1 câu hỏi bật lên giữa video (nếu có).
-  - [ ] Hỏi trợ giảng **Snoop** 1 câu thật sự thắc mắc và đọc câu trả lời.
-  - [ ] Đợi 1 bạn học AI (Ducky, Naveen, Cụt, Dino) lên tiếng và trả lời bạn ấy 1 câu.
-  - [ ] Nếu bài là slide: bôi đen 1 câu gợi ý trên slide và bấm hỏi, xem câu hỏi tự điền (bỏ qua nếu bài là video).
-  - [ ] Mở tab **Sổ hiểu bài**, viết lại 1 ý chính bằng lời mình và nhờ Snoop nhận xét.
+- [x] **Cả hai (làm độc lập trên `https://preclass-online.com/` bằng tài khoản riêng):**
+  - [x] Vào **Lớp học AI**, chọn 1 module bất kỳ, xem video ít nhất 3 phút.
+  - [x] Trả lời 1 câu hỏi bật lên giữa video (nếu có). *(Phong: không có câu nào bật lên trong 3 phút đầu bài Ngày 1.)*
+  - [x] Hỏi trợ giảng **Snoop** 1 câu thật sự thắc mắc và đọc câu trả lời.
+  - [x] Đợi 1 bạn học AI (Ducky, Naveen, Cụt, Dino) lên tiếng và trả lời bạn ấy 1 câu.
+  - [x] Nếu bài là slide: bôi đen 1 câu gợi ý trên slide và bấm hỏi, xem câu hỏi tự điền (bỏ qua nếu bài là video). *(Phong: bài Ngày 1 là video có thuyết minh nên bỏ qua.)*
+  - [x] Mở tab **Sổ hiểu bài**, viết lại 1 ý chính bằng lời mình và nhờ Snoop nhận xét.
 - [x] **Đỗ Hồng Vỹ (chính) · Đinh Hoàng Phong (soát):**
   - [x] Chụp màn hình câu hỏi Snoop và câu trả lời, lưu thành `work/img/snoop-1.png` — đã chèn link và viết nhận xét đầy đủ trong `work/1-product.md`.
   - [x] Đối chiếu `docs/data-dictionary.md`, lập bảng **Bản đồ dấu vết** (7 dòng: bước làm · file và sự kiện · cột quan trọng · dấu vết nói được gì, không nói được gì).
