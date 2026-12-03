@@ -66,7 +66,7 @@ for r in nb:
     touch(r['ma_hv'], ts(r['tao_luc_vn']))
 active = set(first)
 
-# ---- video: thời điểm cặp người x video đạt 90%
+# ---- video: thời điểm cặp người x video đạt 80%
 seg, done_at, opened = C.defaultdict(list), {}, set()
 ended = set()
 for r in sorted(ve, key=lambda r: r['thoi_diem_vn']):

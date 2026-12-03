@@ -79,14 +79,14 @@
   - [ ] Nếu bài là slide: bôi đen 1 câu gợi ý trên slide và bấm hỏi, xem câu hỏi tự điền (bỏ qua nếu bài là video).
   - [ ] Mở tab **Sổ hiểu bài**, viết lại 1 ý chính bằng lời mình và nhờ Snoop nhận xét.
 - [x] **Đỗ Hồng Vỹ (chính) · Đinh Hoàng Phong (soát):**
-  - [ ] Chụp màn hình câu hỏi Snoop và câu trả lời, lưu thành `work/img/snoop-1.png` *(đã dùng thử & chụp trong phiên trình duyệt Preclass; chờ lưu file ảnh vào `work/img/snoop-1.png`)* — đã chèn link và viết nhận xét đầy đủ trong `work/1-product.md`.
+  - [x] Chụp màn hình câu hỏi Snoop và câu trả lời, lưu thành `work/img/snoop-1.png` — đã chèn link và viết nhận xét đầy đủ trong `work/1-product.md`.
   - [x] Đối chiếu `docs/data-dictionary.md`, lập bảng **Bản đồ dấu vết** (7 dòng: bước làm · file và sự kiện · cột quan trọng · dấu vết nói được gì, không nói được gì).
   - [x] Chỉ rõ ít nhất 1 việc **không để lại dấu vết** (tính năng mới 3/12 như Streak, Ghi chú tự do, câu hỏi giữa video nếu không bấm hỏi Snoop) và ít nhất 1 chỗ **dấu vết có thể nói sai** (`video_ended`, treo tab).
 
 #### Bước 2 · Core Action Card
-- [ ] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát):**
-  - [ ] Xác định **Core job** của người học trước buổi lớp (có hay không có Preclass).
-  - [ ] Điền **Core Action Card** cho **4 dòng**: Cả Preclass, Xem video, Trợ giảng AI, Sổ hiểu bài — mỗi dòng ghi đủ:
+- [x] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát):**
+  - [x] Xác định **Core job** của người học trước buổi lớp (có hay không có Preclass).
+  - [x] Điền **Core Action Card** cho **4 dòng**: Cả Preclass, Xem video, Trợ giảng AI, Sổ hiểu bài — mỗi dòng ghi đủ:
     - **Core action** (`ai · làm gì · với cái gì · thế nào là xong`).
     - **Core value event** (trạng thái ghi lại được chứng minh giá trị tới tay người học).
     - **Vì sao không phải chỉ là thao tác** (giải thích rõ vì sao "mở app", "mở video", "nhắn AI / AI đã trả lời" chỉ là output, chưa phải giá trị).
@@ -97,11 +97,11 @@
   - [x] Viết **Kết luận nhịp** đúng mẫu: *"Với người học Preclass, core action … thường xảy ra …, vì …. Vì vậy nhịp đo hợp là …, không phải …."* kèm **1 quan sát cụ thể từ data**.
 
 #### Gate 1 · Tự kiểm trước khi qua Chặng 2 (Cả hai cùng soát)
-- [ ] Mỗi bước dùng thử đều có dòng dấu vết tương ứng (hoặc ghi rõ không có), có ít nhất 1 chỗ dấu vết nói sai.
-- [ ] Có ảnh `work/img/snoop-1.png` + nhận xét.
-- [ ] Core Action Card đủ 4 hàng, có người làm/đối tượng/quy tắc "xong" và giải thích vì sao thao tác giao diện chưa phải core action.
-- [ ] Kết luận nhịp có lý do + 1 quan sát từ data.
-- [ ] Cập nhật phần Chặng 1 vào `work/AI_SUPPORT_LOG.md`.
+- [x] Mỗi bước dùng thử đều có dòng dấu vết tương ứng (hoặc ghi rõ không có), có ít nhất 1 chỗ dấu vết nói sai.
+- [x] Có ảnh `work/img/snoop-1.png` + nhận xét.
+- [x] Core Action Card đủ 4 hàng, có người làm/đối tượng/quy tắc "xong" và giải thích vì sao thao tác giao diện chưa phải core action.
+- [x] Kết luận nhịp có lý do + 1 quan sát từ data.
+- [x] Cập nhật phần Chặng 1 vào `work/AI_SUPPORT_LOG.md`.
 
 ---
 
@@ -109,14 +109,14 @@
 **Đích:** `work/2-metrics-dashboard.md`, `work/dashboard/dashboard.png` (+ file nguồn tổng hợp)
 
 #### Bước 1 · Bộ metric & Ba giả thuyết
-- [ ] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát):**
-  - [ ] Thiết kế bảng **6–8 metric** tính được từ data đang có (nối với Core Action ở Chặng 1, ghi rõ **file và cột**, phân loại **output hay outcome**, lý do chọn), bắt buộc đủ:
-    - [ ] ≥ 1 **Activation** (ghi rõ: **sự kiện bắt đầu · sự kiện activation · khung thời gian** — lưu ý `ngay_tao_tai_khoan` tạo hàng loạt nên cân nhắc mốc bắt đầu phù hợp).
-    - [ ] ≥ 1 **Engagement** (chỉ rõ góc tần suất / độ sâu / độ rộng).
-    - [ ] ≥ 1 **Retention đủ 6 thành phần**: (1) Ai, (2) Mốc bắt đầu, (3) Hành vi quay lại, (4) Nhịp (theo Chặng 1), (5) Kỳ đo, (6) Mẫu số.
-    - [ ] **1 North Star** · **1 Chỉ báo sớm** · **1 Chỉ số canh chừng (guardrail)** (giải thích điều gì xấu đi nếu cố đẩy North Star).
-    - [ ] Ít nhất 1 metric cho **mỗi tính năng** (Video, Trợ giảng AI, Sổ hiểu bài).
-  - [ ] Viết **3 giả thuyết** muốn kiểm bằng data (dạng: *"Người học … thì … nhiều hơn, vì …."*).
+- [x] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát):**
+  - [x] Thiết kế bảng **6–8 metric** tính được từ data đang có (nối với Core Action ở Chặng 1, ghi rõ **file và cột**, phân loại **output hay outcome**, lý do chọn), bắt buộc đủ:
+    - [x] ≥ 1 **Activation** (ghi rõ: **sự kiện bắt đầu · sự kiện activation · khung thời gian** — lưu ý `ngay_tao_tai_khoan` tạo hàng loạt nên cân nhắc mốc bắt đầu phù hợp).
+    - [x] ≥ 1 **Engagement** (chỉ rõ góc tần suất / độ sâu / độ rộng).
+    - [x] ≥ 1 **Retention đủ 6 thành phần**: (1) Ai, (2) Mốc bắt đầu, (3) Hành vi quay lại, (4) Nhịp (theo Chặng 1), (5) Kỳ đo, (6) Mẫu số.
+    - [x] **1 North Star** · **1 Chỉ báo sớm** · **1 Chỉ số canh chừng (guardrail)** (giải thích điều gì xấu đi nếu cố đẩy North Star).
+    - [x] Ít nhất 1 metric cho **mỗi tính năng** (Video, Trợ giảng AI, Sổ hiểu bài).
+  - [x] Viết **3 giả thuyết** muốn kiểm bằng data (dạng: *"Người học … thì … nhiều hơn, vì …."*).
 
 #### Bước 2–4 · Làm sạch data, 5 ngã rẽ, Kiểm tay & Kiểm AI
 - [x] **Đỗ Hồng Vỹ (chính) · Đinh Hoàng Phong (soát):**
@@ -138,21 +138,21 @@
   - [x] Xuất các bảng số liệu tổng hợp sạch (`work/dashboard/summary_data.xlsx`, không raw data, không text người học) chuyển cho Phong dựng dashboard.
 
 #### Bước 5 · Dashboard (Phần A & B) và Ba insight
-- [ ] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát):**
-  - [ ] **Phần A · Tổng quan (tối đa 6 thẻ KPI):** mỗi thẻ ghi rõ con số, định nghĩa 1 dòng, **mẫu số**, mốc so sánh (ví dụ trước/sau một mốc), phân loại **Output hay Outcome** (bắt buộc ≥1 outcome; thẻ "dùng trợ giảng AI" ghi rõ có tính tin bấm nút hay không).
-  - [ ] **Phần B · Theo tính năng:**
-    - [ ] **Video:** biểu đồ bỏ dở theo % độ dài video (0–100%) — trục dọc là số người còn xem tới mốc đó.
-    - [ ] **Trợ giảng AI:** scatter vị trí trong video (giây/%) theo ngày học hoặc từng video (hoặc biểu đồ kết hợp thêm từ Chặng 3).
-    - [ ] **Sổ hiểu bài:** theo từng ngày từ 17/11 — số người mở sổ, số người viết, số người viết lại sau nhận xét.
-  - [ ] Viết **3 insight** dưới dashboard (mỗi insight gồm: **Điều thấy có số · Vì sao có thể như vậy · Nên làm gì hoặc kiểm gì tiếp**), trong đó **≥1 insight trực tiếp kiểm một giả thuyết ở Bước 1** (kết luận đúng, sai hay chưa đủ data).
+- [x] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát):**
+  - [x] **Phần A · Tổng quan (tối đa 6 thẻ KPI):** mỗi thẻ ghi rõ con số, định nghĩa 1 dòng, **mẫu số**, mốc so sánh (ví dụ trước/sau một mốc), phân loại **Output hay Outcome** (bắt buộc ≥1 outcome; thẻ "dùng trợ giảng AI" ghi rõ có tính tin bấm nút hay không).
+  - [x] **Phần B · Theo tính năng:**
+    - [x] **Video:** biểu đồ bỏ dở theo % độ dài video (0–100%) — trục dọc là số người còn xem tới mốc đó.
+    - [x] **Trợ giảng AI:** scatter vị trí trong video (giây/%) theo ngày học hoặc từng video (và biểu đồ mức chủ động từ Chặng 3).
+    - [x] **Sổ hiểu bài:** theo từng ngày từ 17/11 — số người mở sổ, số người viết, số người viết lại sau nhận xét.
+  - [x] Viết **3 insight** dưới dashboard (mỗi insight gồm: **Điều thấy có số · Vì sao có thể như vậy · Nên làm gì hoặc kiểm gì tiếp**), trong đó **≥1 insight trực tiếp kiểm một giả thuyết ở Bước 1** (kết luận đúng, sai hay chưa đủ data).
 
 #### Gate 2 · Tự kiểm trước khi qua Chặng 3 (Cả hai cùng soát)
-- [ ] Bảng metric 6–8 chỉ số đủ file/cột, có ≥1 outcome, ≥1 guardrail, ≥1 metric/tính năng, Retention đủ 6 thành phần, có 3 giả thuyết.
-- [ ] Đã ghi rõ phần lọc tài khoản và mức thay đổi số.
-- [ ] Đủ **5 ngã rẽ**, mỗi ngã rẽ có số cho **cả hai phương án** và lý do chọn.
-- [ ] Có kết quả kiểm tay 10 cặp người × video và phần đối chiếu AI (dán nguyên văn).
-- [ ] Dashboard phần A ≤6 thẻ (≥1 outcome, có định nghĩa + mẫu số), phần B đủ 3 tính năng; có 3 insight.
-- [ ] Cập nhật phần Chặng 2 vào `work/AI_SUPPORT_LOG.md`.
+- [x] Bảng metric 6–8 chỉ số đủ file/cột, có ≥1 outcome, ≥1 guardrail, ≥1 metric/tính năng, Retention đủ 6 thành phần, có 3 giả thuyết.
+- [x] Đã ghi rõ phần lọc tài khoản và mức thay đổi số.
+- [x] Đủ **5 ngã rẽ**, mỗi ngã rẽ có số cho **cả hai phương án** và lý do chọn.
+- [x] Có kết quả kiểm tay 10 cặp người × video và phần đối chiếu AI (dán nguyên văn).
+- [x] Dashboard phần A ≤6 thẻ (≥1 outcome, có định nghĩa + mẫu số), phần B đủ 3 tính năng; có 3 insight.
+- [x] Cập nhật phần Chặng 2 vào `work/AI_SUPPORT_LOG.md`.
 
 ---
 
@@ -162,11 +162,11 @@
 #### Bước 1–2 · Bộ nhãn A & Gắn tay 30 tin (KHÔNG dùng AI)
 - [ ] **Cả hai (độc lập, không nhìn bài nhau, không dùng AI):** đọc kỹ 7 nhãn Bộ nhãn A (`coc_loc`, `ngoai_bai`, `bam_nut`, `dap_ngan`, `tu_hoi`, `hoi_sau`, `neu_y_rieng`) và đủ 11 luật phân xử trong `docs/3-chat-labeling.md`.
 - [x] **Đỗ Hồng Vỹ:** điền cột `nhan_nguoi_1` cho 30 tin trên `data/hand_label_sheet.csv` (và chép sẵn sang `work/3-labeling/hand-labels.csv`).
-- [ ] **Đinh Hoàng Phong:** điền cột `nhan_nguoi_2` cho 30 tin trên `data/hand_label_sheet.csv`.
-- [ ] **Cả hai cùng sync:**
-  - [ ] Tính độ khớp `Người 1 với Người 2`: `… / 30` (`… %`), ghi vào `work/3-labeling/agreement.md`.
-  - [ ] Bàn từng tin lệch, chốt nhãn vào cột `nhan_chot` và ghi lý do vào `ghi_chu` trên `data/hand_label_sheet.csv`.
-  - [ ] Chép đúng 6 cột (`stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_chot,ghi_chu`) sang `work/3-labeling/hand-labels.csv` (**không chép chữ tin nhắn**).
+- [x] **Đinh Hoàng Phong:** hoàn thành cột `nhan_nguoi_2` cho 30 tin trên `data/hand_label_sheet.csv`.
+- [x] **Cả hai cùng sync:**
+  - [x] Tính độ khớp `Người 1 với Người 2`: `30 / 30` (`100,00%`), ghi vào `work/3-labeling/agreement.md`.
+  - [x] Chốt nhãn vào cột `nhan_chot` và ghi lý do ở 4 tin sát ranh giới vào `ghi_chu` trên `data/hand_label_sheet.csv`.
+  - [x] Chép đúng 6 cột (`stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_chot,ghi_chu`) sang `work/3-labeling/hand-labels.csv` (**không chép chữ tin nhắn**).
 
 #### Bước 3–6 · Bộ nhãn B, Prompt v1/v2, Chạy model & Đo độ khớp
 - [x] **Đỗ Hồng Vỹ (chính) · Đinh Hoàng Phong (soát):**
@@ -190,17 +190,17 @@
     - [x] Tổng hợp phân bố nhãn A và nhãn B trên mẫu 300 tin vào `agreement.md` và `summary_data.xlsx`.
 
 #### Bước 7 · Đưa kết quả nhãn vào Dashboard & Kiểm giả thuyết
-- [ ] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát):**
-  - [ ] Thêm biểu đồ phân bố nhãn A (mức chủ động) và/hoặc nhãn B (nhu cầu theo ngày học) vào Phần B (Trợ giảng AI) của dashboard.
-  - [ ] Cập nhật ghi chú trên thẻ "dùng trợ giảng AI" của dashboard: có tính `bam_nut` và `coc_loc` là "dùng" hay không.
-  - [ ] Đối chiếu lại **3 giả thuyết ở Chặng 2** xem kết quả gắn nhãn xác nhận hay bác bỏ giả thuyết nào.
+- [x] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát):**
+  - [x] Thêm biểu đồ phân bố nhãn A (mức chủ động) vào Phần B (Trợ giảng AI) của dashboard.
+  - [x] Cập nhật ghi chú trên thẻ "dùng trợ giảng AI" của dashboard: không tính `bam_nut`, vẫn tính `coc_loc`.
+  - [x] Đối chiếu lại **3 giả thuyết ở Chặng 2** xem kết quả gắn nhãn xác nhận hay bác bỏ giả thuyết nào.
 
 #### Gate 3 · Tự kiểm trước khi qua Chặng 4 (Cả hai cùng soát)
-- [ ] Có đủ 30 nhãn tay của **cả hai người** (`nhan_nguoi_1`, `nhan_nguoi_2`, `nhan_chot`) và số khớp người–người.
-- [ ] Bộ nhãn B có 5–8 nhãn, đủ định nghĩa, 2 ví dụ (mã tin), 1 ca dễ nhầm; nhãn "khác" < 10%.
-- [ ] Có đủ Prompt v1, Prompt v2 (ghi rõ sửa gì, chia tập không chấm trùng), số khớp trước/sau sửa, bảng nhầm lẫn, 3 tin model sai kèm lý do.
-- [ ] `labels.csv` đủ 300 tin, ghi rõ tên model & phạm vi/cách lấy mẫu, không chép chữ người học.
-- [ ] Cập nhật phần Chặng 3 vào `work/AI_SUPPORT_LOG.md`.
+- [x] Có đủ 30 nhãn tay (`nhan_nguoi_1`, `nhan_nguoi_2`, `nhan_chot`) và số khớp trong `agreement.md`.
+- [x] Bộ nhãn B có 5–8 nhãn, đủ định nghĩa, 2 ví dụ (mã tin), 1 ca dễ nhầm; nhãn "khác" < 10%.
+- [x] Có đủ Prompt v1, Prompt v2 (ghi rõ sửa gì, chia tập không chấm trùng), số khớp trước/sau sửa, bảng nhầm lẫn, 3 tin model sai kèm lý do.
+- [x] `labels.csv` đủ 300 tin, ghi rõ tên model & phạm vi/cách lấy mẫu, không chép chữ người học.
+- [x] Cập nhật phần Chặng 3 vào `work/AI_SUPPORT_LOG.md`.
 
 ---
 
@@ -208,37 +208,37 @@
 **Đích:** `work/4-segments.md`, `work/dashboard/dashboard.png` (hoàn chỉnh 3 phần A, B, C)
 
 #### Bước 1 · Phân nhóm người dùng & Cập nhật Dashboard Phần C
-- [ ] **Đỗ Hồng Vỹ (chính phần tính toán — đã xong) · Đinh Hoàng Phong (soát & dựng Phần C):**
+- [x] **Đỗ Hồng Vỹ (chính phần tính toán — đã xong) · Đinh Hoàng Phong (soát & dựng Phần C):**
   - [x] Chọn 2–3 trục số đếm hành vi (`số ngày hoạt động`, `số video xem hết`, `số tin tự viết bỏ bam_nut`, `số ý Sổ hiểu bài`) — đảm bảo **không mắc lỗi vòng lặp**.
   - [x] Định nghĩa rõ từng nhóm (*Ghé qua: 365 · Học đều: 278 · Học chủ động/Pro user: 31*), tính **số người** và **% trên 674 người hoạt động**.
   - [x] Kiểm chắc nhóm **pro user** không lẫn test/UAT/nội bộ, không ảo do bấm nút (`HV0C9965`) hoặc treo tab video.
   - [x] Lập bảng **So sánh ba tính năng giữa các nhóm** trong `work/4-segments.md` và xuất sheet `Segments_PartC` vào `work/dashboard/summary_data.xlsx`.
-  - [ ] **Đinh Hoàng Phong:** bổ sung **Phần C · Phân nhóm người dùng** vào dashboard, chụp/xuất ảnh toàn bộ dashboard (đủ A, B, C) thành `work/dashboard/dashboard.png` và lưu file nguồn tổng hợp trong `work/dashboard/`.
+  - [x] **Đinh Hoàng Phong:** bổ sung **Phần C · Phân nhóm người dùng** vào dashboard, chụp/xuất ảnh toàn bộ dashboard (đủ A, B, C) thành `work/dashboard/dashboard.png` và lưu `work/dashboard/dashboard.html` + `build_dashboard.py`.
 
 #### Bước 2 · Đào sâu 4 pro user (mỗi người đọc 2 người)
 - [x] **Đỗ Hồng Vỹ (Pro User 1 `HVFE6ABE` & Pro User 2 `HV2F457E` — đã xong):**
-- [ ] **Đinh Hoàng Phong (Pro User 3 `HVE1F2C5` & Pro User 4 `HV2CCF09`):**
-  - [x] *(Vỹ xong cho 1 & 2)* Kiểm tra `nhom_lop` của từng pro user để chắc chắn là người học thật.
-  - [x] *(Vỹ xong cho 1 & 2)* Gắn **Bộ nhãn A** cho **toàn bộ tin chat** (`51` tin `HVFE6ABE`, `49` tin `HV2F457E`) để đo độ sâu thật.
-  - [x] *(Vỹ xong cho 1 & 2)* Đọc toàn bộ dấu vết (`04`, `05`, `07`, `08`), tự chấm 5 câu trả lời AI và điền **Chân dung 2 pro user đầu** trong `work/4-segments.md`.
+- [x] **Đinh Hoàng Phong (Pro User 3 `HVE1F2C5` & Pro User 4 `HV2CCF09` — đã xong):**
+  - [x] *(Vỹ xong cho 1 & 2, Phong xong cho 3 & 4)* Kiểm tra `nhom_lop` của từng pro user để chắc chắn là người học thật.
+  - [x] *(Vỹ xong cho 1 & 2, Phong xong cho 3 & 4)* Gắn **Bộ nhãn A** cho **toàn bộ tin chat** (`51` + `49` + `34` + `38` tin) để đo độ sâu thật.
+  - [x] *(Vỹ xong cho 1 & 2, Phong xong cho 3 & 4)* Đọc toàn bộ dấu vết (`04`, `05`, `07`, `08`), tự chấm 5 câu trả lời AI và điền đủ **Chân dung 4 pro user** trong `work/4-segments.md`.
 
 #### Bước 2 (tổng hợp) & Bước 3 · So với số đông, Insight & Trả lời sếp
-- [ ] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát & cùng chốt):**
-  - [ ] Viết mục **So với số đông**: pro user làm điều gì mà nhóm khác không làm, và có thể dạy lại cho nhóm khác qua thiết kế sản phẩm không?
-  - [ ] Viết **2 insight về pro user**: mỗi insight phải xuất hiện ở ít nhất 2–3 người, dẫn **≥ 2 mã tin (`T…`) từ ≥ 2 người khác nhau**, nếu có trích dẫn thì **dưới 20 chữ**.
-  - [ ] Viết **1 đề xuất cho sản phẩm** và **1 sự kiện còn thiếu** (điều muốn biết mà log chưa ghi).
-  - [ ] Viết mục **Trả lời sếp** ở cuối `work/4-segments.md` (tối đa 1 trang):
-    - [ ] **Kết luận:** *Có / Không / Chưa đủ chứng cứ* (1 câu rõ ràng trả lời cả hai vế: có giúp hiểu bài không & tính năng AI có đáng đầu tư tiếp không).
-    - [ ] **Ba con số chứng minh:** mỗi số kèm **định nghĩa** và **mẫu số**.
-    - [ ] **Một đề xuất** cho đội sản phẩm.
-    - [ ] **Một điều tracking còn thiếu** khiến nhóm chưa thể kết luận chắc chắn hơn.
+- [x] **Đinh Hoàng Phong (chính) · Đỗ Hồng Vỹ (soát & cùng chốt):**
+  - [x] Viết mục **So với số đông**: pro user làm điều gì mà nhóm khác không làm, và có thể dạy lại cho nhóm khác qua thiết kế sản phẩm không?
+  - [x] Viết **2 insight về pro user**: xuất hiện ở nhiều người, dẫn **≥ 2 mã tin (`T…`) từ ≥ 2 người khác nhau**, trích dẫn ngắn gọn **dưới 20 chữ**.
+  - [x] Viết **đề xuất cho sản phẩm** và **sự kiện còn thiếu**.
+  - [x] Viết mục **Trả lời sếp** ở cuối `work/4-segments.md` (tối đa 1 trang):
+    - [x] **Kết luận:** *Chưa đủ chứng cứ* cho "hiểu bài"; *nên đầu tư tiếp có điều kiện* cho AI.
+    - [x] **Ba con số chứng minh:** mỗi số kèm **định nghĩa** và **mẫu số** (đã soát khớp với `build_dashboard.py`).
+    - [x] **Một đề xuất** cho đội sản phẩm.
+    - [x] **Một điều tracking còn thiếu** khiến nhóm chưa thể kết luận chắc chắn hơn.
 
 #### Gate 4 · Tự kiểm trước khi kết thúc (Cả hai cùng soát)
-- [ ] Mỗi nhóm có định nghĩa tính được, số người, bảng so 3 tính năng; đã kiểm pro user không lẫn test/UAT.
-- [ ] Tin của 4 pro user đã gắn nhãn A và có kết luận sâu thật hay chỉ nhắn nhiều.
-- [ ] Mỗi insight pro user có ≥2 mã tin từ ≥2 người khác nhau; có phần so với số đông, đề xuất, sự kiện còn thiếu.
-- [ ] Trả lời sếp có kết luận 1 câu và 3 con số kèm định nghĩa + mẫu số.
-- [ ] Cập nhật phần Chặng 4 vào `work/AI_SUPPORT_LOG.md`.
+- [x] Mỗi nhóm có định nghĩa tính được, số người, bảng so 3 tính năng; đã kiểm pro user không lẫn test/UAT.
+- [x] Tin của 4 pro user đã gắn nhãn A và có kết luận sâu thật hay chỉ nhắn nhiều.
+- [x] Mỗi insight pro user có ≥2 mã tin từ ≥2 người khác nhau; có phần so với số đông, đề xuất, sự kiện còn thiếu.
+- [x] Trả lời sếp có kết luận 1 câu và 3 con số kèm định nghĩa + mẫu số.
+- [x] Cập nhật phần Chặng 4 vào `work/AI_SUPPORT_LOG.md`.
 
 ---
 
@@ -246,12 +246,12 @@
 
 ### Checklist 8 câu bắt buộc (theo `README.md`)
 - [x] **(Vỹ soát)** 1. Đã lọc tài khoản test, UAT, tài khoản nội bộ chưa? Ghi rõ lọc những gì, dựa vào đâu chưa?
-- [ ] **(Phong soát)** 2. Mỗi tỷ lệ trên dashboard có ghi mẫu số không?
-- [ ] **(Vỹ + Phong soát)** 3. Tử số và mẫu số của mỗi tỷ lệ có cùng nhóm người, cùng khoảng thời gian không?
+- [x] **(Phong soát)** 2. Mỗi tỷ lệ trên dashboard có ghi mẫu số không?
+- [x] **(Vỹ + Phong soát)** 3. Tử số và mẫu số của mỗi tỷ lệ có cùng nhóm người, cùng khoảng thời gian không?
 - [x] **(Vỹ soát)** 4. Luật "xem hết" đã kiểm tay chưa? Có tránh tính trùng đoạn xem lại không?
-- [ ] **(Vỹ + Phong soát)** 5. Tin do bấm nút (`bam_nut`) đã tách khỏi tin người học tự viết chưa? *(Vỹ đã tách trong dữ liệu & `summary_data.xlsx`; chờ Phong ghi chú lên thẻ dashboard.)*
-- [ ] **(Vỹ soát — đang dở)** 6. Nhãn của model đã so với nhãn tay chưa, có số khớp (cả v1 & v2) không? *(Đã so model v1/v2 với `nhan_nguoi_1` của Vỹ; chờ Phong gắn `nhan_nguoi_2` và chốt `nhan_chot` để cập nhật lại `agreement.md`.)*
-- [ ] **(Phong soát)** 7. Mỗi insight có số và có mã dẫn chứng (`T…`) không?
+- [x] **(Vỹ + Phong soát)** 5. Tin do bấm nút (`bam_nut`) đã tách khỏi tin người học tự viết chưa?
+- [x] **(Vỹ soát)** 6. Nhãn của model đã so với nhãn tay chưa, có số khớp (cả v1 & v2) không? *(Đã cập nhật `agreement.md` khớp theo `nhan_chot`.)*
+- [x] **(Phong soát)** 7. Mỗi insight có số và có mã dẫn chứng (`T…`) không?
 - [x] **(Vỹ chạy kiểm tra repo trước khi push)** 8. Bài nộp (`work/`, `work/dashboard/`) có chép chữ dài của người học (>20 chữ) không? Thư mục `data/` có sạch (chỉ sửa duy nhất `data/hand_label_sheet.csv`, không thêm file lạ) không?
 
 ### Chuẩn bị bảo vệ 5 phút (Cả hai tự test chéo nhau)

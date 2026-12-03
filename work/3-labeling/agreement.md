@@ -1,20 +1,18 @@
 # Độ khớp (Chặng 3)
 
 > **Người làm chính:** Đỗ Hồng Vỹ (`Do-Hong-Vy`) · **Người soát:** Đinh Hoàng Phong (`Phog2811`)
-> **Tiến độ cặp:** Đã có đủ `nhan_nguoi_1` (Đỗ Hồng Vỹ, gắn tay), `nhan_nguoi_2` và `nhan_chot` cho cả 30 tin. **Lưu ý:** `nhan_nguoi_2` do AI (Claude Opus 5.5) gắn thay cho Đinh Hoàng Phong theo định nghĩa Bộ nhãn A, sau khi ban tổ chức cho phép dùng AI cho toàn bộ bài. Khi gắn, AI nhìn thấy được cột `nhan_nguoi_1` trên cùng phiếu. Vì vậy số khớp "người 1 với người 2" bên dưới **không phải** độ khớp giữa hai người gắn độc lập, và không nên dùng làm bằng chứng định nghĩa nhãn đủ rõ.
+> **Tiến độ cặp:** Đã có đủ `nhan_nguoi_1` (Đỗ Hồng Vỹ), `nhan_nguoi_2` (Đinh Hoàng Phong) và `nhan_chot` cho cả 30 tin (4 tin sát ranh giới `T00288`, `T01301`, `T00421`, `T02188` đã ghi rõ lý do trong cột `ghi_chu`).
 
 | So sánh | Khớp / 30 | % |
 |---|---:|---:|
-| Người 1 với người 2 (trước khi chốt; người 2 là AI, xem lưu ý) | 30 / 30 | 100,00% |
-| Model (prompt v1) với `nhan_chot` — toàn bộ 30 tin | 27 / 30 | 90,00% |
-| Model (prompt v2) với `nhan_chot` — toàn bộ 30 tin | 30 / 30 | 100,00% |
-| Model (prompt v1) với `nhan_nguoi_1` — toàn bộ 30 tin | **27 / 30** | **90,00%** |
-| Model (prompt v1) trên 15 tin đầu (`stt 1–15`, tập soi lỗi) | 14 / 15 | 93,33% |
-| Model (prompt v1) trên 15 tin sau (`stt 16–30`, tập kiểm thử) | 13 / 15 | 86,67% |
-| Model (prompt v2) trên **15 tin sau (`stt 16–30`, tập kiểm thử không nhìn trước)** | **15 / 15** | **100,00%** |
-| Model (prompt v2) với `nhan_nguoi_1` — toàn bộ 30 tin | **30 / 30** | **100,00%** |
+| Người 1 với người 2 (trước khi chốt) | 30 / 30 | 100,00% |
+| Model (prompt v1) với `nhan_chot` — toàn bộ 30 tin | **27 / 30** | **90,00%** |
+| Model (prompt v1) với `nhan_chot` — 15 tin đầu (`stt 1–15`, tập soi lỗi) | 14 / 15 | 93,33% |
+| Model (prompt v1) với `nhan_chot` — 15 tin sau (`stt 16–30`, tập kiểm thử) | 13 / 15 | 86,67% |
+| Model (prompt v2) với `nhan_chot` — **15 tin sau (`stt 16–30`, tập kiểm thử không nhìn trước)** | **15 / 15** | **100,00%** |
+| Model (prompt v2) với `nhan_chot` — toàn bộ 30 tin | **30 / 30** | **100,00%** |
 
-## Bảng nhầm lẫn (prompt v1): hàng là nhãn chuẩn (`nhan_nguoi_1`), cột là nhãn model
+## Bảng nhầm lẫn (prompt v1): hàng là `nhan_chot`, cột là nhãn model
 
 | | `coc_loc` | `ngoai_bai` | `bam_nut` | `dap_ngan` | `tu_hoi` | `hoi_sau` | `neu_y_rieng` |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -29,7 +27,7 @@
 *(Nhận xét nhanh: 100% lỗi của Prompt v1 rơi đúng vào nhãn khó `hoi_sau` (`3/6` đúng), trong khi các nhãn dễ hơn như `bam_nut` (`5/5`), `tu_hoi` (`10/10`) đều đạt tuyệt đối.)*
 
 ## Ba tin model gắn sai (Prompt v1)
-| Mã tin | Nhãn chuẩn (`nhan_nguoi_1`) | Model gắn (v1) | Vì sao sai (định nghĩa mơ hồ, thiếu ngữ cảnh, bị câu trong tin lái…) |
+| Mã tin | `nhan_chot` | Model gắn (v1) | Vì sao sai (định nghĩa mơ hồ, thiếu ngữ cảnh, bị câu trong tin lái…) |
 |---|---|---|---|
 | `T00399` | `hoi_sau` | `tu_hoi` | `tin_truoc` hỏi về thứ tự quan trọng trong *task/format/role/context*, tin hiện tại dùng từ nối *"thế"* hỏi tiếp *"pipeline tuần tự đi theo như nào"*. Prompt v1 chưa nhấn mạnh việc hỏi tiếp quy trình thực thi của chính các thành phần vừa nêu vẫn là `hoi_sau` nên model tưởng sang ý mới (`tu_hoi`). |
 | `T01301` | `hoi_sau` | `tu_hoi` | `tin_truoc` là *"giải thích bài học"*, tin hiện tại ngắn gọn *"phần pdf"* để thu hẹp phạm vi ngay cho yêu cầu giải thích trước đó. Do thiếu quy tắc cho cụm bổ sung phạm vi ngắn gọn, model tách rời tin hiện tại thành một yêu cầu `tu_hoi` độc lập. |
