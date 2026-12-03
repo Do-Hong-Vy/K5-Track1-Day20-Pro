@@ -160,7 +160,7 @@
 **Đích:** `data/hand_label_sheet.csv`, `work/3-labeling/hand-labels.csv`, `codebook-B.md`, `prompt.md`, `agreement.md`, `labels.csv`
 
 #### Bước 1–2 · Bộ nhãn A & Gắn tay 30 tin (KHÔNG dùng AI)
-- [ ] **Cả hai (độc lập, không nhìn bài nhau, không dùng AI):** đọc kỹ 7 nhãn Bộ nhãn A (`coc_loc`, `ngoai_bai`, `bam_nut`, `dap_ngan`, `tu_hoi`, `hoi_sau`, `neu_y_rieng`) và đủ 11 luật phân xử trong `docs/3-chat-labeling.md`.
+- [x] **Cả hai (độc lập, không nhìn bài nhau, không dùng AI):** đọc kỹ 7 nhãn Bộ nhãn A (`coc_loc`, `ngoai_bai`, `bam_nut`, `dap_ngan`, `tu_hoi`, `hoi_sau`, `neu_y_rieng`) và đủ 11 luật phân xử trong `docs/3-chat-labeling.md`.
 - [x] **Đỗ Hồng Vỹ:** điền cột `nhan_nguoi_1` cho 30 tin trên `data/hand_label_sheet.csv` (và chép sẵn sang `work/3-labeling/hand-labels.csv`).
 - [x] **Đinh Hoàng Phong:** hoàn thành cột `nhan_nguoi_2` cho 30 tin trên `data/hand_label_sheet.csv`.
 - [x] **Cả hai cùng sync:**
