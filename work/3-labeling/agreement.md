@@ -1,11 +1,13 @@
 # Độ khớp (Chặng 3)
 
 > **Người làm chính:** Đỗ Hồng Vỹ (`Do-Hong-Vy`) · **Người soát:** Đinh Hoàng Phong (`Phog2811`)
-> **Lưu ý tiến độ cặp:** Hiện bảng dưới đây đang đối chiếu Prompt v1 và Prompt v2 với cột `nhan_nguoi_1` (30 tin gắn tay độc lập của Đỗ Hồng Vỹ). Khi Đinh Hoàng Phong gắn xong cột `nhan_nguoi_2` và hai người chốt `nhan_chot`, cặp sẽ điền thêm hàng `Người 1 với người 2` và cập nhật lại đối chiếu theo `nhan_chot`.
+> **Tiến độ cặp:** Đã có đủ `nhan_nguoi_1` (Đỗ Hồng Vỹ, gắn tay), `nhan_nguoi_2` và `nhan_chot` cho cả 30 tin. **Lưu ý:** `nhan_nguoi_2` do AI (Claude Opus 5.5) gắn thay cho Đinh Hoàng Phong theo định nghĩa Bộ nhãn A, sau khi ban tổ chức cho phép dùng AI cho toàn bộ bài. Khi gắn, AI nhìn thấy được cột `nhan_nguoi_1` trên cùng phiếu. Vì vậy số khớp "người 1 với người 2" bên dưới **không phải** độ khớp giữa hai người gắn độc lập, và không nên dùng làm bằng chứng định nghĩa nhãn đủ rõ.
 
 | So sánh | Khớp / 30 | % |
 |---|---:|---:|
-| Người 1 với người 2 (trước khi chốt) | *(chờ `nhan_nguoi_2` của Đinh Hoàng Phong)* | |
+| Người 1 với người 2 (trước khi chốt; người 2 là AI, xem lưu ý) | 30 / 30 | 100,00% |
+| Model (prompt v1) với `nhan_chot` — toàn bộ 30 tin | 27 / 30 | 90,00% |
+| Model (prompt v2) với `nhan_chot` — toàn bộ 30 tin | 30 / 30 | 100,00% |
 | Model (prompt v1) với `nhan_nguoi_1` — toàn bộ 30 tin | **27 / 30** | **90,00%** |
 | Model (prompt v1) trên 15 tin đầu (`stt 1–15`, tập soi lỗi) | 14 / 15 | 93,33% |
 | Model (prompt v1) trên 15 tin sau (`stt 16–30`, tập kiểm thử) | 13 / 15 | 86,67% |

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preclass Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root { --surface:#ffffff; --bg:#f6f6f4; --text:#191919; --muted:#666666; --line:#e4e4e0;
+          --s1:#257de0; --s2:#f47230; --s3:#00b894; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:1200px; margin:0 auto; padding:24px 16px 40px; }
+  h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:17px; margin:28px 0 4px; } h3 { font-size:14px; margin:0 0 2px; }
+  .sub, .note { color:var(--muted); font-size:12.5px; margin:0; }
+  .grid { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); margin-top:12px; }
+  .cards { grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); }
+  .two { grid-template-columns:repeat(auto-fit,minmax(420px,1fr)); }
+  .k span:first-child { flex:1; }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .k { font-size:12px; color:var(--muted); display:flex; justify-content:space-between; gap:8px; }
+  .tag { font-size:11px; padding:1px 7px; border-radius:99px; border:1px solid var(--line); white-space:nowrap; }
+  .tag.out { background:#eef5ff; border-color:#c8ddf7; }
+  .v { font-size:30px; font-weight:650; margin:6px 0 2px; font-variant-numeric:tabular-nums; }
+  .v small { font-size:14px; font-weight:500; color:var(--muted); }
+  .cmp { font-size:12.5px; margin-top:6px; padding-top:6px; border-top:1px dashed var(--line); }
+  .chart { position:relative; height:280px; margin-top:8px; }
+  .wide { grid-column:1/-1; }
+  .ph { border-style:dashed; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Preclass · Người học có hiểu bài trước buổi lớp không?</h1>
+  <p class="sub" id="scope"></p>
+
+  <h2>A. Tổng quan</h2>
+  <p class="note">Mỗi thẻ: con số · định nghĩa · mẫu số · so với gì. Viền xanh = outcome.</p>
+  <div class="grid cards" id="cards"></div>
+
+  <h2>B. Theo tính năng</h2>
+  <div class="grid two">
+    <section class="card">
+      <h3>Video · Người học bỏ dở ở đâu?</h3>
+      <p class="note" id="b1note"></p>
+      <div class="chart"><canvas id="b1"></canvas></div>
+    </section>
+    <section class="card">
+      <h3>Sổ hiểu bài · Từ ngày ra mắt 17/11, ai dùng, dùng tới đâu?</h3>
+      <p class="note">Số người mỗi ngày: mở sổ (08 opened) · viết và nhờ nhận xét lần đầu (08 reviewed, lần 1) · viết lại sau nhận xét (08 reviewed, lần ≥ 2).</p>
+      <div class="chart"><canvas id="b3"></canvas></div>
+    </section>
+    <section class="card">
+      <h3>Trợ giảng AI · Người học nhắn AI ở mức chủ động nào?</h3>
+      <p class="note" id="b4note"></p>
+      <div class="chart"><canvas id="b4"></canvas></div>
+    </section>
+    <section class="card">
+      <h3>Trợ giảng AI · Người học hỏi ở đoạn nào của bài?</h3>
+      <p class="note" id="b2note"></p>
+      <div class="chart" style="height:320px"><canvas id="b2"></canvas></div>
+    </section>
+  </div>
+
+  <h2>C. Phân nhóm người dùng</h2>
+  <p class="note">Luật nhóm (4-segments.md): <b>Pro user</b> = ≥ 4 ngày hoạt động VÀ (≥ 10 tin tự viết HOẶC ≥ 5 tin tự viết + ≥ 2 ý trong sổ) · <b>Học đều</b> = ≥ 3 ngày hoạt động HOẶC ≥ 3 video xem hết · <b>Ghé qua</b> = còn lại. Mẫu số: người hoạt động.</p>
+  <div class="grid two">
+    <section class="card"><h3>Mỗi nhóm bao nhiêu người?</h3><div class="chart" style="height:220px"><canvas id="c1"></canvas></div></section>
+    <section class="card"><h3>Các nhóm dùng ba tính năng khác nhau thế nào?</h3>
+      <p class="note">% người trong nhóm. Chỉ số tự viết dùng để chia nhóm nên không đưa vào đây (tránh vòng lặp).</p>
+      <div class="chart" style="height:260px"><canvas id="c2"></canvas></div></section>
+  </div>
+
+  <p class="note" style="margin-top:24px">Nguồn: work/dashboard/build_dashboard.py tính từ data/ (bản xuất 30/11/2026). Trang này chỉ chứa số đã tổng hợp.</p>
+</main>
+<script>
+const M = /*__DATA__*/null;
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const [S1, S2, S3, MUTED, LINE] = ['--s1','--s2','--s3','--muted','--line'].map(css);
+const n = x => x.toLocaleString('vi-VN');
+
+document.getElementById('scope').textContent =
+  `Đã bỏ ${M.loc.bo_tai_khoan} tài khoản nhóm dev, labcoach-k3, (không ghi) (N1) · ${n(M.loc.nguoi_hoat_dong)} người hoạt động (có dấu vết ở bất kỳ file 02–08, N2) trên ${n(M.loc.tong_tai_khoan - M.loc.bo_tai_khoan)} tài khoản · ${n(M.loc.khong_co_dau_vet)} tài khoản chưa từng dùng · Data 10/09–30/11/2026`;
+
+const ns = M.north_star.theo_tuan, wk = Object.keys(ns), last = ns[wk.at(-1)], prev = ns[wk.at(-2)];
+const fmtW = w => w.slice(8,10) + '/' + w.slice(5,7);
+const cards = [
+  { t:'North Star · Ngày học được chuẩn bị xong', out:true, v:n(M.north_star.tong), u:`lượt · ${M.north_star.so_nguoi} người`,
+    d:'Cặp người × ngày học có ≥ 1 video xem hết VÀ ≥ 1 lần tự xử lý (tin tự viết hoặc ý trong sổ) cùng ngày học.',
+    m:'Mẫu số: không có (số đếm). Tuần tính theo lúc đạt đủ hai điều kiện.',
+    c:`Tuần ${fmtW(wk.at(-1))}: ${last} · tuần ${fmtW(wk.at(-2))}: ${prev}` },
+  { t:'Activation trong 7 ngày', out:true, v:M.activation.pct + '%', u:`${M.activation.dat}/${n(M.activation.mau_so)}`,
+    d:'Đạt một ngày học được chuẩn bị xong trong 7 ngày kể từ dấu vết đầu tiên.',
+    m:'Mẫu số: người hoạt động có dấu vết đầu tiên từ 06/10 (khi file 04 bắt đầu ghi).',
+    c:`Không giới hạn 7 ngày: ${M.activation.phuong_an_bo_khong_gioi_han_7_ngay[0]}/${M.activation.phuong_an_bo_khong_gioi_han_7_ngay[1]} người` },
+  { t:'Retention tuần 1', out:true, v:M.retention.tuan_1.pct + '%', u:`${M.retention.tuan_1.quay_lai}/${M.retention.tuan_1.mau_so}`,
+    d:'Tuần kế tiếp tuần activation có xem hết video, tin tự viết hoặc ý trong sổ.',
+    m:'Mẫu số: người đã activation và có đủ tuần 1 để quan sát (tới 29/11).',
+    c:`Tuần 2: ${M.retention.tuan_2.pct}% (${M.retention.tuan_2.quay_lai}/${M.retention.tuan_2.mau_so}) · tính "có dấu vết bất kỳ": ${M.retention.tuan_1.phuong_an_bo_dau_vet_bat_ky_pct}%` },
+  { t:'Video · Tỷ lệ xem hết', out:false, v:M.video.pct + '%', u:`${n(M.video.xem_het[0])}/${n(M.video.xem_het[1])} cặp`,
+    d:'Cặp người × video có phần đã phát (gộp đoạn trùng) ≥ 80% độ dài (N3).',
+    m:`Mẫu số: cặp người × video đã mở, bỏ ${M.video.so_video_thieu_do_dai} video không có độ dài.`,
+    c:`Mở trước 17/11: ${M.video.truoc_17_11}% · từ 17/11: ${M.video.tu_17_11}%` },
+  { t:'Dùng trợ giảng AI (tự viết)', out:false, v:M.ai.pct_tu_viet + '%', u:`${M.ai.tu_viet_nguoi}/${M.ai.mau_so}`,
+    d:'Người gửi ≥ 1 tin tự viết. KHÔNG tính tin do nút tự điền; CÓ tính tin cộc lốc (coc_loc), vì nhãn A mới gắn cho mẫu 300 tin, chưa lọc được theo người.',
+    m:'Mẫu số: người hoạt động.',
+    c:`Tính cả tin bấm nút: ${M.ai.pct_ke_ca_bam_nut}% · Canh chừng: ${M.guardrail_hoi_lai.pct}% tin là lần hỏi lại ≥ 2 về cùng câu (${M.guardrail_hoi_lai.so_tin_lan_2_tro_len}/${M.guardrail_hoi_lai.mau_so})` },
+  { t:'Sổ hiểu bài · Viết lại sau nhận xét', out:true, v:M.so_hieu_bai.pct_viet_lai + '%', u:`${M.so_hieu_bai.viet_lai}/${M.so_hieu_bai.mau_so_hoat_dong_tu_17_11}`,
+    d:'Người có ≥ 1 ý nhờ Snoop nhận xét từ 2 lần trở lên (07 so_lan_nho_nhan_xet ≥ 2).',
+    m:'Mẫu số: người hoạt động từ 17/11 (ngày sổ ra mắt).',
+    c:`Phễu: mở sổ ${M.so_hieu_bai.pct_mo}% → viết ${M.so_hieu_bai.pct_viet}% → viết lại ${M.so_hieu_bai.pct_viet_lai}%` },
+];
+document.getElementById('cards').innerHTML = cards.map(c => `
+  <div class="card" style="${c.out ? 'border-left:4px solid ' + S1 : ''}">
+    <div class="k"><span>${c.t}</span><span class="tag ${c.out ? 'out' : ''}">${c.out ? 'outcome' : 'output'}</span></div>
+    <div class="v">${c.v} <small>${c.u}</small></div>
+    <p class="note">${c.d}</p><p class="note">${c.m}</p>
+    <div class="cmp">${c.c}</div>
+  </div>`).join('');
+
+Chart.defaults.font.family = 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+Chart.defaults.color = MUTED;
+Chart.defaults.borderColor = LINE;
+Chart.defaults.animation = false;
+const axis = (title, extra = {}) => ({ title:{ display:true, text:title }, grid:{ color:LINE }, ...extra });
+
+const B = M.B_video_bo_do;
+document.getElementById('b1note').textContent =
+  `% số cặp người × video (mẫu số ${n(B.so_cap)} cặp đã mở) có đoạn đã phát đi qua mốc đó. Mốc 0% chỉ còn ${B.pct_cap_con_phat[0]}%: phần lớn cặp bị mất là MỞ MÀ KHÔNG PHÁT, sau đó đường gần như phẳng.`;
+new Chart(b1, { type:'line',
+  data:{ labels:B.moc_pct.map(x => x + '%'), datasets:[{ label:'% cặp còn phát tới mốc', data:B.pct_cap_con_phat,
+    borderColor:S1, backgroundColor:S1, borderWidth:2, pointRadius:4, tension:0 }] },
+  options:{ maintainAspectRatio:false, interaction:{ mode:'index', intersect:false },
+    plugins:{ legend:{ display:false }, tooltip:{ callbacks:{ label:c => `${c.parsed.y}% số cặp` } } },
+    scales:{ x:axis('Vị trí trong video (% độ dài)'), y:axis('% cặp người × video', { min:0, max:100 }) } } });
+
+const N = M.B_so_theo_ngay;
+new Chart(b3, { type:'line',
+  data:{ labels:N.ngay, datasets:[
+    { label:'Mở sổ', data:N.mo_so, borderColor:S1, backgroundColor:S1 },
+    { label:'Viết, nhờ nhận xét lần 1', data:N.viet, borderColor:S2, backgroundColor:S2 },
+    { label:'Viết lại sau nhận xét', data:N.viet_lai, borderColor:S3, backgroundColor:S3 } ]
+    .map(d => ({ ...d, borderWidth:2, pointRadius:4, tension:0 })) },
+  options:{ maintainAspectRatio:false, interaction:{ mode:'index', intersect:false },
+    plugins:{ legend:{ position:'top', align:'start' } },
+    scales:{ x:axis('Ngày'), y:axis('Số người', { beginAtZero:true, ticks:{ precision:0 } }) } } });
+
+const A = M.B_nhan_A;
+document.getElementById('b4note').textContent =
+  `Số tin theo nhãn A trên mẫu ngẫu nhiên ${A.tong} tin (model gắn bằng Prompt v2, khớp 15/15 tin kiểm thử). Bị động (bam_nut + dap_ngan + coc_loc): ${A.bi_dong}/${A.tong}. Trong tin tự viết, ${A.chu_dong_tren_tu_viet[0]}/${A.chu_dong_tren_tu_viet[1]} ở mức chủ động trở lên.`;
+new Chart(b4, { type:'bar',
+  data:{ labels:A.nhan, datasets:[{ label:'Số tin', data:A.so_tin, backgroundColor:S1, borderRadius:4, barPercentage:.7 }] },
+  options:{ indexAxis:'y', maintainAspectRatio:false, plugins:{ legend:{ display:false } },
+    scales:{ x:axis('Số tin', { beginAtZero:true }), y:{ grid:{ display:false } } } } });
+
+const SC = M.C_phan_nhom, segs = Object.keys(SC);
+new Chart(c1, { type:'bar',
+  data:{ labels:segs, datasets:[{ label:'Số người', data:segs.map(s => SC[s].so_nguoi), backgroundColor:S1, borderRadius:4, barPercentage:.6 }] },
+  options:{ indexAxis:'y', maintainAspectRatio:false, plugins:{ legend:{ display:false },
+    tooltip:{ callbacks:{ label:c => `${c.parsed.x} người (${SC[segs[c.dataIndex]].pct_nguoi}% người hoạt động)` } } },
+    layout:{ padding:{ right:70 } },
+    scales:{ x:axis('Số người', { beginAtZero:true }), y:{ grid:{ display:false } } } },
+  plugins:[{ id:'lbl', afterDatasetsDraw(ch) { const { ctx } = ch; ctx.save(); ctx.fillStyle = css('--text'); ctx.font = '12px system-ui';
+    ch.getDatasetMeta(0).data.forEach((b, i) => ctx.fillText(`${SC[segs[i]].so_nguoi} · ${SC[segs[i]].pct_nguoi}%`, b.x + 6, b.y + 4)); ctx.restore(); } }] });
+new Chart(c2, { type:'bar',
+  data:{ labels:segs, datasets:[
+    { label:'Có ≥ 1 video xem hết', key:'pct_co_video_xem_het', backgroundColor:S1 },
+    { label:'Trả lời bạn học AI', key:'pct_tra_loi_ban_hoc_AI', backgroundColor:S2 },
+    { label:'Viết ≥ 1 ý trong sổ', key:'pct_viet_so', backgroundColor:S3 } ]
+    .map(d => ({ ...d, data:segs.map(s => SC[s][d.key]), borderRadius:4, borderColor:'#fff', borderWidth:2 })) },
+  options:{ maintainAspectRatio:false, plugins:{ legend:{ position:'top', align:'start' }, tooltip:{ callbacks:{ label:c => `${c.dataset.label}: ${c.parsed.y}%` } } },
+    scales:{ x:{ grid:{ display:false } }, y:axis('% người trong nhóm', { min:0, max:100 }) } } });
+
+const P = M.B_ai_scatter;
+document.getElementById('b2note').textContent =
+  `Mỗi chấm là một tin (${n(M.B_ai_co_vi_tri[0])}/${n(M.B_ai_co_vi_tri[1])} tin có ghi vị trí). Trục ngang: giây trong phần bài lúc gửi; trục dọc: ngày học. ${M.B_ai_60s.tu_viet[0]}/${M.B_ai_60s.tu_viet[1]} tin tự viết gửi trong 60 giây đầu của phần bài, tin bấm nút chỉ ${M.B_ai_60s.bam_nut[0]}/${M.B_ai_60s.bam_nut[1]}. Tin dồn ở ngày học 1–4.`;
+const jitter = pts => pts.map(([x, y]) => ({ x, y: y + (Math.random() - .5) * .5 }));
+new Chart(b2, { type:'scatter',
+  data:{ datasets:[
+    { label:'Tin tự viết', data:jitter(P.tu_viet), backgroundColor:S1 + 'aa', borderColor:'#fff', borderWidth:1, pointRadius:4 },
+    { label:'Tin do nút tự điền (bấm nút)', data:jitter(P.bam_nut), backgroundColor:S2 + 'aa', borderColor:'#fff', borderWidth:1, pointRadius:4 } ] },
+  options:{ maintainAspectRatio:false,
+    plugins:{ legend:{ position:'top', align:'start' }, tooltip:{ callbacks:{ label:c => `${c.dataset.label}: giây ${c.parsed.x}, ngày học ${Math.round(c.parsed.y)}` } } },
+    scales:{ x:axis('Vị trí trong phần bài (giây)', { min:0 }), y:axis('Ngày học', { min:0, max:28, ticks:{ stepSize:2 } }) } } });
+</script>
+</body>
+</html>

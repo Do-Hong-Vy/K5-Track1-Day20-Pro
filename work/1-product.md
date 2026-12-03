@@ -24,14 +24,14 @@
 ## Core Action Card (Bước 2)
 <!-- Phần của Đinh Hoàng Phong (Phog2811) -->
 
-**Core job của người học:**
+**Core job của người học:** trước mỗi buổi lớp, nắm được ý chính của bài ngày đó, đủ để theo kịp buổi lớp và biết mình còn vướng chỗ nào.
 
 | | Core action (ai · làm gì · với cái gì · thế nào là xong) | Core value event | Vì sao không phải chỉ là thao tác |
 |---|---|---|---|
-| Cả Preclass | | | |
-| Xem video | | | |
-| Trợ giảng AI | | | |
-| Sổ hiểu bài | | | |
+| Cả Preclass | **Người học** · học trước bài của **ngày học N** · bằng video, AI và sổ · **xong** khi đã xem phần lớn bài (≥ 80% độ dài, gộp đoạn trùng — luật N3) **và** có ít nhất một lần tự xử lý nội dung (tự gõ câu hỏi về bài, trả lời bạn học AI có ý, hoặc viết một ý vào sổ) | Ngày học N của người đó được "chuẩn bị xong" | "Mở app" hay "mở video" không chứng minh người học đã đi qua bài. Một người mở video rồi bỏ đi vẫn để lại `video_opened` mà không nhận được gì. |
+| Xem video | **Người học** · xem **một video bài giảng** · **xong** khi phần video đã thật sự phát, **gộp đoạn trùng**, đạt ≥ 80% `do_dai_giay` (luật N3, Vỹ kiểm tay 10/10) | Cặp người × video đạt ngưỡng xem | `video_opened` là output. `video_ended` có thể sinh ra do tua tới cuối mà không xem, nên phải dùng các đoạn đã phát (`cac_doan_da_xem`). |
+| Trợ giảng AI | **Người học** · **tự gõ** câu hỏi hoặc lời đáp về bài (không tính tin do nút tự điền) · với Snoop hoặc bạn học AI · **xong** khi sau câu trả lời người học **đi tiếp**: hỏi sâu thêm, tự nêu ý, hoặc không phải hỏi lại cùng câu | Một lượt hỏi đáp khép lại mà người học không hỏi lại cùng ý; hoặc người học nêu được ý riêng sau câu trả lời | "AI đã trả lời" chỉ là output. Nhắn AI nhiều có thể là vì AI trả lời chưa trúng, phải hỏi lại. Data **không có dấu vết "đã hiểu"**, chỉ suy được qua tin tiếp theo (nhãn A ở Chặng 3) và cột `lan_hoi_thu_ve_cung_cau`. |
+| Sổ hiểu bài | **Người học** · **viết lại một ý chính** bằng lời mình · trong Sổ hiểu bài · **xong** khi đã nhờ Snoop nhận xét và **viết lại sau nhận xét** (hoặc trả lời câu ôn) | Một ý có `so_lan_nho_nhan_xet ≥ 2`, hoặc có `tra_loi_khi_on_tap` | Mở tab sổ (`so_hieu_bai_opened`) chưa phải là dùng. Viết một lần rồi bỏ cũng chưa chắc hiểu. Sửa theo nhận xét mới là dấu hiệu người học đang tự chỉnh cách hiểu của mình. |
 
 ## Kết luận nhịp (Bước 3)
 *(Đỗ Hồng Vỹ thực hiện)*

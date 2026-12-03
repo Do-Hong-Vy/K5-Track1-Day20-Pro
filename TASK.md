@@ -173,7 +173,7 @@
   - [x] **Bước 3 · Bộ nhãn B (`work/3-labeling/codebook-B.md`):**
     - [x] Lọc tài khoản test/UAT, lấy ngẫu nhiên **50 tin** từ `05_tutor_chat.csv` (ghi rõ cách lấy mẫu).
     - [x] Đọc 50 tin và gom thành **6 nhãn** đo **nội dung/nhu cầu** (không lặp lại bộ A; loại trừ nhau; gợi hành động sản phẩm; nhãn "khác" = **2,0% < 10%**).
-    - [x] Ghi đủ cho mỗi nhãn: tên ngắn, định nghĩa 1 câu, **2 ví dụ bằng mã tin** (`T…`), **1 trường hợp dễ nhầm với nhãn khác & cách phân biệt**. *(Chờ Phong duyệt tính rõ ràng & hữu ích.)*
+    - [x] Ghi đủ cho mỗi nhãn: tên ngắn, định nghĩa 1 câu, **2 ví dụ bằng mã tin** (`T…`), **1 trường hợp dễ nhầm với nhãn khác & cách phân biệt**. *(Phong đã duyệt, góp ý ghi cuối `codebook-B.md`.)*
   - [x] **Bước 4 · Viết Prompt v1 (`work/3-labeling/prompt.md`):**
     - [x] Đủ vai & nhiệm vụ; đầy đủ định nghĩa, ví dụ, luật phân xử bộ A & bộ B.
     - [x] Có ngữ cảnh: lời AI đang được trả lời (`loi_ai_dang_duoc_tra_loi`) và tin trước của cùng người học (`tin_truoc_cua_nguoi_hoc_trong_hoi_thoai`).

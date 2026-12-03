@@ -12,3 +12,14 @@
 | `khac` | Yêu cầu hoàn toàn ngoài khóa học/sản phẩm (du lịch, kiến thức đời sống không liên quan) hoặc cố tình tiêm lệnh (prompt injection) để moi cấu hình hệ thống. | `T00036` | `T00858` | Dễ nhầm với `giai_thich_khai_niem` khi người học ngụy trang prompt injection dưới dạng hỏi bài (như `T00036`): hễ nội dung đòi trích xuất system prompt/model/cấu hình ẩn thì gắn `khac`. |
 
 **Nhãn "khác" chiếm bao nhiêu % trong 50 tin:** 1 / 50 tin = **2,0%** (`T00036`), đạt yêu cầu dưới 10%. *(Ghi chú phân bố ước đọc 50 tin: `giai_thich_khai_niem` 26 tin · `hoi_bai_tap_va_quiz` 14 tin · `tom_tat_va_dieu_huong` 4 tin · `giao_tiep_xa_giao` 3 tin · `hoi_lop_hoc_va_tinh_nang` 2 tin · `khac` 1 tin).*
+
+## Soát của Đinh Hoàng Phong (người soát)
+
+**Kết luận: duyệt, không cần sửa nhãn.** 6 nhãn đều có định nghĩa, 2 ví dụ, ca dễ nhầm. Nhãn `khac` chiếm 2,0% trên 50 tin và 3,67% trên 300 tin, dưới mức 10%. Đã đọc lại 12 tin ví dụ trong `data/05_tutor_chat.csv`, cả 12 tin đúng với nhãn được gán.
+
+Đã kiểm thêm trên `labels.csv` (300 tin), có 2 góp ý:
+
+1. **Luật "ưu tiên `hoi_bai_tap_va_quiz` khi có `dang_lam_bai`" viết chặt hơn cách đang gắn thực tế.** Có 16/38 tin có `dang_lam_bai` mang nhãn khác `hoi_bai_tap_va_quiz`. Đọc lại thì cách gắn đó là đúng: người học hỏi khái niệm chung trong lúc màn câu kiểm tra đang mở (`T00991` "MCP là gì??", `T02035`), có tin còn nói thẳng là không liên quan đến câu kiểm tra (`T02036`). Đề nghị sửa câu phân biệt thành: *ưu tiên `hoi_bai_tap_va_quiz` khi **nội dung tin** gắn với câu đang làm; chỉ có cột `dang_lam_bai` mà hỏi khái niệm chung thì vẫn là `giai_thich_khai_niem`.*
+2. **`giai_thich_khai_niem` gộp cả tin bấm nút.** Trong 176 tin `giai_thich_khai_niem` có 79 tin (45%) là `bam_nut` (nhãn A). Khi đọc con số "58,67% cần giải thích khái niệm", nên nói rõ gần một nửa trong đó là câu app tự điền khi bấm nút, không phải nhu cầu người học tự viết ra.
+
+Các tin `coc_loc` ở Bộ nhãn A nhưng mang nhãn B là nhu cầu học (`T00023` "giải thích", `T00439` "không hiểu") là hợp lý: tin quá ngắn để đánh giá độ sâu, nhưng vẫn nói được người học cần gì.
