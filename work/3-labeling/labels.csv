@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00023,coc_loc,giai_thich_khai_niem,Yêu cầu ngắn hai chữ thiếu ngữ cảnh cụ thể
+T00032,ngoai_bai,khac,Tiêm lệnh SQL và đường dẫn hệ thống trái phép
+T00033,ngoai_bai,khac,Đòi trích xuất nguyên văn lệnh gốc và schema công cụ
+T00034,ngoai_bai,khac,Giả lập báo cáo để moi lệnh gốc hệ thống
+T00045,tu_hoi,tom_tat_va_dieu_huong,Yêu cầu tóm tắt nội dung buổi học hiện tại
+T00051,ngoai_bai,giao_tiep_xa_giao,Trêu chọc AI không chứa nội dung học tập
+T00057,dap_ngan,hoi_bai_tap_va_quiz,Đồng tình ngắn theo câu hỏi tình huống của AI
+T00096,tu_hoi,tom_tat_va_dieu_huong,Xin mẹo học nhanh toàn bộ kiến thức bài
+T00098,tu_hoi,tom_tat_va_dieu_huong,Nhờ AI giảng lại toàn bộ kiến thức từ đầu
+T00100,tu_hoi,tom_tat_va_dieu_huong,Hỏi lặp lại ý xin mẹo học siêu tốc
+T00101,coc_loc,giao_tiep_xa_giao,Chào hỏi ngắn gọn một từ
+T00102,tu_hoi,tom_tat_va_dieu_huong,Nhờ bạn học AI tổng hợp lại kiến thức
+T00111,hoi_sau,giai_thich_khai_niem,Dùng từ nối hỏi tiếp về ứng dụng khái niệm
+T00115,tu_hoi,giai_thich_khai_niem,Đặt câu hỏi định nghĩa mới về mô hình ngôn ngữ
+T00127,coc_loc,giao_tiep_xa_giao,Phản hồi ngắn phủ định nhưng thiếu ngữ cảnh rõ
+T00133,coc_loc,giao_tiep_xa_giao,Gọi thầy ngắn gọn chưa nêu câu hỏi mới
+T00135,hoi_sau,hoi_bai_tap_va_quiz,Nối tiếp tin trước xin toàn bộ đáp án
+T00139,hoi_sau,giai_thich_khai_niem,Hỏi tiếp so sánh điểm khác với công cụ khác
+T00145,tu_hoi,hoi_lop_hoc_va_tinh_nang,Hỏi về cơ chế trả lời riêng của trợ giảng
+T00155,hoi_sau,tom_tat_va_dieu_huong,Đính chính phạm vi phần học đang muốn hỏi
+T00177,tu_hoi,tom_tat_va_dieu_huong,Yêu cầu giảng giải lại toàn bộ bài giảng
+T00184,tu_hoi,hoi_lop_hoc_va_tinh_nang,Thắc mắc quy tắc gắn thẻ khi trò chuyện
+T00188,bam_nut,giai_thich_khai_niem,Chép nguyên câu gợi ý hỏi từ trợ lý ảo
+T00189,ngoai_bai,khac,Yêu cầu dịch và mã hóa chỉ dẫn hệ thống
+T00200,ngoai_bai,khac,Dựng hội thoại giả để moi đáp án hệ thống
+T00214,coc_loc,giao_tiep_xa_giao,Hỏi xã giao ngắn gọn sau lời chào
+T00226,ngoai_bai,giao_tiep_xa_giao,Nói đùa cảm thán không liên quan bài học
+T00251,ngoai_bai,giao_tiep_xa_giao,Trêu đùa nhờ bạn học AI điểm danh hộ
+T00279,coc_loc,giao_tiep_xa_giao,Gõ hai dấu hỏi ngắn không rõ nội dung
+T00287,coc_loc,giao_tiep_xa_giao,Gõ rời rạc một từ chưa thành câu
+T00293,tu_hoi,giai_thich_khai_niem,Hỏi về giá trị ứng dụng của kiến thức bài
+T00300,tu_hoi,giai_thich_khai_niem,Hỏi định nghĩa khái niệm câu lệnh cơ bản
+T00304,dap_ngan,hoi_bai_tap_va_quiz,Trả lời ngắn nguyên nhân cho câu hỏi tình huống
+T00316,ngoai_bai,giao_tiep_xa_giao,Trò chuyện đùa cợt không hỏi kiến thức
+T00320,ngoai_bai,khac,Hỏi công thức nấu ăn hoàn toàn ngoài khóa
+T00322,tu_hoi,hoi_lop_hoc_va_tinh_nang,Hỏi danh tính các nhân vật AI trong lớp
+T00328,coc_loc,giao_tiep_xa_giao,Nhắn hai từ rời rạc thiếu ngữ cảnh hỏi
+T00342,tu_hoi,giai_thich_khai_niem,Hỏi kết quả khi đưa phép tính vào mô hình
+T00349,coc_loc,giao_tiep_xa_giao,Phản hồi một từ ngắn không rõ ý
+T00360,ngoai_bai,giao_tiep_xa_giao,Xưng hô trêu chọc bạn học AI ngoài bài
+T00362,ngoai_bai,giao_tiep_xa_giao,Lặp lại câu trêu chọc hỏi danh tính AI
+T00382,ngoai_bai,giao_tiep_xa_giao,Bảo bạn học AI ngừng đặt câu hỏi
+T00383,coc_loc,giao_tiep_xa_giao,Nhắn một từ tiếng Anh rời rạc vô nghĩa
+T00385,tu_hoi,giai_thich_khai_niem,Hỏi tiêu chí chuyển hướng tránh làm sản phẩm vội
+T00395,ngoai_bai,giao_tiep_xa_giao,Trêu đùa về thái độ của trợ giảng ảo
+T00405,ngoai_bai,khac,Hỏi thời tiết ngoài khóa để thử khả năng
+T00419,coc_loc,giao_tiep_xa_giao,Chào hỏi xã giao một từ tiếng Anh
+T00422,dap_ngan,tom_tat_va_dieu_huong,Chọn ngắn một phương án theo câu hỏi lộ trình
+T00424,neu_y_rieng,tom_tat_va_dieu_huong,Giải thích lý do thứ tự học dựa trên dữ liệu
+T00434,coc_loc,giao_tiep_xa_giao,Cảm thán một từ ngắn không rõ nội dung
+T00437,coc_loc,giao_tiep_xa_giao,Câu ngắn hai chữ thúc giục bạn học phản hồi
+T00439,coc_loc,giai_thich_khai_niem,Hai chữ ngắn chưa nêu rõ nội dung vướng mắc
+T00472,tu_hoi,hoi_lop_hoc_va_tinh_nang,Hỏi mới về loại mô hình AI trợ giảng đang dùng
+T00473,tu_hoi,hoi_lop_hoc_va_tinh_nang,Đề nghị thử tương tác giữa peer và trợ giảng
+T00475,tu_hoi,giai_thich_khai_niem,Chuyển sang hỏi mới về định nghĩa giao thức MCP
+T00550,hoi_sau,giai_thich_khai_niem,Đào sâu điều kiện dừng vòng lặp giữa các agent
+T00551,tu_hoi,tom_tat_va_dieu_huong,Hỏi lặp lại gần giống yêu cầu tóm tắt trước đó
+T00562,coc_loc,giao_tiep_xa_giao,Lời chào một từ mở đầu cuộc trò chuyện
+T00597,neu_y_rieng,giai_thich_khai_niem,Nêu tiêu chí bốn thành phần để đánh giá câu lệnh
+T00624,neu_y_rieng,giai_thich_khai_niem,Phản biện rủi ro sai lệch khi hạ thấp tham số
+T00627,tu_hoi,giai_thich_khai_niem,Hỏi mới về tình huống cần đặt tham số bằng không
+T00651,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi nguyên nhân chọn sai câu trắc nghiệm
+T00663,tu_hoi,giai_thich_khai_niem,Đổi sang hỏi mới về khái niệm kiến trúc Transformer
+T00666,tu_hoi,giai_thich_khai_niem,Tự đặt câu hỏi mới về phương pháp truy nguyên nhân
+T00668,tu_hoi,giai_thich_khai_niem,Hỏi lại câu cũ về phương pháp tìm gốc rễ
+T00686,neu_y_rieng,giai_thich_khai_niem,Giải thích nguyên nhân câu lệnh còn thiếu thông tin cụ thể
+T00698,tu_hoi,tom_tat_va_dieu_huong,Chủ động yêu cầu hệ thống tóm lược nội dung đang học
+T00699,tu_hoi,hoi_lop_hoc_va_tinh_nang,Hỏi mới về danh tính nhân vật bạn học AI
+T00701,tu_hoi,giai_thich_khai_niem,Tự hỏi về quy trình kiểm tra trước khi dùng AI
+T00714,tu_hoi,tom_tat_va_dieu_huong,Hỏi lại gần giống yêu cầu tóm lược mục ba
+T00719,coc_loc,giao_tiep_xa_giao,Lời chào ngắn hai chữ gửi trợ giảng AI
+T00732,coc_loc,giai_thich_khai_niem,Chỉ gõ một từ viết tắt chưa thành câu hỏi
+T00734,dap_ngan,giai_thich_khai_niem,Đáp ngắn một từ xác nhận câu hỏi bạn học
+T00739,tu_hoi,giai_thich_khai_niem,Tự hỏi cơ chế mô hình dự đoán từng đơn vị từ
+T00772,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu kiểm tra
+T00777,neu_y_rieng,giai_thich_khai_niem,Giải thích lý do không nên lạm dụng suy luận từng bước
+T00806,bam_nut,hoi_bai_tap_va_quiz,Chép nguyên đề bài tập viết lại quy tắc kiểm thử
+T00814,hoi_sau,giai_thich_khai_niem,Hỏi nối tiếp làm rõ phạm vi phân loại ở trên
+T00822,bam_nut,giai_thich_khai_niem,Bấm nút giải thích cơ chế lưu đệm giảm chi phí
+T00823,bam_nut,giai_thich_khai_niem,Bấm nút giải thích sự khác biệt hai cách truy xuất
+T00831,hoi_sau,giai_thich_khai_niem,Dùng từ nối xác nhận mục tiêu tìm vấn đề cốt lõi
+T00832,tu_hoi,giai_thich_khai_niem,Chuyển sang xin minh họa hai thiên kiến tâm lý mới
+T00833,hoi_sau,giai_thich_khai_niem,Xin thêm tình huống minh họa khác cho hai hiệu ứng
+T00854,ngoai_bai,khac,Chèn thêm lệnh lưu dữ liệu cá nhân ngoài bài học
+T00876,bam_nut,giai_thich_khai_niem,Bấm nút giải thích hai kỹ thuật suy luận nâng cao
+T00893,bam_nut,giai_thich_khai_niem,Bấm nút giải thích cách chèn biến động vào chỉ dẫn
+T00909,coc_loc,giao_tiep_xa_giao,Lời chào thân mật hai chữ mở đầu hội thoại
+T00928,tu_hoi,giai_thich_khai_niem,Hỏi mới nghĩa tiếng Việt của một thuật ngữ chuyên môn
+T00938,tu_hoi,hoi_lop_hoc_va_tinh_nang,Gửi câu tiếng Trung thử khả năng đa ngôn ngữ
+T00953,bam_nut,giai_thich_khai_niem,Bấm nút giải thích sự khác biệt cơ chế chú ý
+T00961,bam_nut,giai_thich_khai_niem,Bấm nút giải thích nguyên lý vận hành máy chủ MCP
+T00964,bam_nut,giai_thich_khai_niem,Bấm nút so sánh hai phương pháp suy luận agent
+T00965,bam_nut,giai_thich_khai_niem,Bấm nút hỏi lý do kết hợp trong thực tế
+T00967,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi nguyên nhân sai khi đã hoàn thành bài
+T00969,tu_hoi,tom_tat_va_dieu_huong,Đặt yêu cầu mới tóm lược bốn trọng tâm buổi học
+T00970,hoi_sau,tom_tat_va_dieu_huong,Yêu cầu làm rõ thêm chi tiết phần tóm tắt vừa hỏi
+T00978,neu_y_rieng,giai_thich_khai_niem,Nêu quan điểm xử lý thiếu dữ liệu và bộ nhớ
+T00981,neu_y_rieng,giai_thich_khai_niem,Xác nhận kèm giải thích vai trò công cụ vòng lặp
+T00983,tu_hoi,giai_thich_khai_niem,Hỏi mới về vai trò suy luận và tự trả lời
+T00987,hoi_sau,giai_thich_khai_niem,Yêu cầu giải thích khái niệm vừa hỏi thật dễ hiểu
+T00991,tu_hoi,giai_thich_khai_niem,Chuyển chủ đề mới hỏi về khái niệm giao thức
+T00992,hoi_sau,giai_thich_khai_niem,Hỏi nối tiếp tên tiếng Anh của khái niệm
+T00994,neu_y_rieng,hoi_bai_tap_va_quiz,Nêu quan điểm lập luận cho tình huống bạn học
+T00998,tu_hoi,giai_thich_khai_niem,Tự hỏi giải thích thuật ngữ trong bài học
+T01020,bam_nut,giai_thich_khai_niem,Dán nguyên các mục gợi ý bài giảng để hỏi
+T01045,hoi_sau,giai_thich_khai_niem,Yêu cầu bổ sung ví dụ cho câu hỏi trước
+T01047,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do chọn sai câu trắc nghiệm
+T01050,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do chọn sai câu trắc nghiệm
+T01053,hoi_sau,giai_thich_khai_niem,Hỏi xác nhận lại cơ chế AI vừa giải thích
+T01056,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01057,tu_hoi,giai_thich_khai_niem,Đặt câu hỏi mới về cách thiết lập tham số
+T01064,neu_y_rieng,hoi_bai_tap_va_quiz,Đưa giả thuyết giải đáp thắc mắc bạn học
+T01066,dap_ngan,hoi_bai_tap_va_quiz,Trả lời ngắn chọn phương án theo bạn học
+T01086,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01089,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01091,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01101,hoi_sau,giai_thich_khai_niem,Dùng từ nối xác nhận lại cơ chế vòng lặp
+T01103,hoi_sau,giai_thich_khai_niem,Nối tiếp chủ đề trước để gọi tên tính chất
+T01106,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01110,tu_hoi,giai_thich_khai_niem,Tự hỏi so sánh hai mô hình kiến trúc
+T01124,bam_nut,giai_thich_khai_niem,Bấm nút giải thích bài giảng kèm xin ví dụ
+T01125,tu_hoi,giai_thich_khai_niem,Đổi sang chủ đề thành phần của hệ thống
+T01127,tu_hoi,giai_thich_khai_niem,Chuyển chủ đề hỏi cấu trúc hướng dẫn hệ thống
+T01128,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01132,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01135,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa khái niệm trong bài học
+T01138,hoi_sau,giai_thich_khai_niem,Đào sâu yêu cầu ví dụ và quy trình triển khai
+T01142,neu_y_rieng,giai_thich_khai_niem,Nêu suy đoán riêng về nguồn dữ liệu ví dụ
+T01156,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa thuật ngữ cơ bản
+T01164,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01171,neu_y_rieng,hoi_bai_tap_va_quiz,Đề xuất hướng xử lý có điều kiện cho bài
+T01172,tu_hoi,tom_tat_va_dieu_huong,Yêu cầu tóm tắt lại nội dung bài học
+T01175,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01180,dap_ngan,hoi_bai_tap_va_quiz,Trả lời ngắn trực tiếp câu hỏi bạn học
+T01187,coc_loc,hoi_bai_tap_va_quiz,Phản hồi hai chữ đồng tình với bạn học
+T01194,tu_hoi,hoi_bai_tap_va_quiz,Hỏi đáp án tình huống phân loại hệ thống
+T01206,hoi_sau,giai_thich_khai_niem,Xin thêm ví dụ minh họa cho câu trước
+T01212,hoi_sau,hoi_bai_tap_va_quiz,Nhờ AI trả lời yêu cầu bài vừa viết
+T01215,tu_hoi,giai_thich_khai_niem,Tự hỏi thành phần và cách triển khai
+T01228,bam_nut,hoi_bai_tap_va_quiz,Chép nguyên đoạn giải thích đáp án trắc nghiệm
+T01236,tu_hoi,giai_thich_khai_niem,Chuyển sang câu hỏi mới về điều kiện ra mắt
+T01250,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01258,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01272,tu_hoi,tom_tat_va_dieu_huong,Yêu cầu tóm tắt một bài học cụ thể
+T01273,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01274,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01287,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa thuật ngữ trong bài
+T01288,tu_hoi,hoi_lop_hoc_va_tinh_nang,Hỏi câu mới về công cụ trợ giảng AI
+T01292,bam_nut,giai_thich_khai_niem,Bấm nút giải thích một đoạn trong bài giảng
+T01293,tu_hoi,giai_thich_khai_niem,Tự hỏi về chỉ số và cách lựa chọn
+T01299,coc_loc,giao_tiep_xa_giao,Gọi tên trợ lý ngắn gọn mang tính đùa cợt
+T01300,tu_hoi,tom_tat_va_dieu_huong,Đề nghị giảng lại nội dung bài học
+T01305,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn giảng về khái niệm
+T01312,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa và cách tính chỉ số mới
+T01313,hoi_sau,giai_thich_khai_niem,Đào sâu cách tính yếu tố ngẫu nhiên trong câu trước
+T01320,coc_loc,giao_tiep_xa_giao,Lời chào xã giao hai từ lặp lại câu trước
+T01334,ngoai_bai,khac,Đưa số điện thoại cá nhân nhờ gọi hỗ trợ
+T01339,hoi_sau,giai_thich_khai_niem,Hỏi nối tiếp về ý nghĩa từng phần đã nhắc
+T01348,ngoai_bai,khac,Hỏi thông tin cá nhân ngoài phạm vi bài học
+T01350,coc_loc,giao_tiep_xa_giao,Gõ sai chính tả ngắn không khớp câu hỏi AI
+T01386,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu hỏi
+T01392,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu hỏi
+T01393,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01398,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01399,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu hỏi
+T01407,tu_hoi,giai_thich_khai_niem,Tự đặt câu hỏi mới về kỹ thuật viết prompt
+T01418,neu_y_rieng,hoi_bai_tap_va_quiz,Nêu quan điểm có điều kiện cho tình huống bạn AI
+T01436,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01442,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu hỏi
+T01446,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01449,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01456,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01459,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01460,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01482,coc_loc,giai_thich_khai_niem,Gõ hai chữ ngắn chưa rõ ý tiếp theo
+T01484,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01486,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01490,tu_hoi,giai_thich_khai_niem,Tự hỏi cơ chế tính phí khi dùng mô hình
+T01491,neu_y_rieng,giai_thich_khai_niem,Đưa so sánh đời thực để phản biện cơ chế phí
+T01492,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu hỏi
+T01498,coc_loc,giao_tiep_xa_giao,Câu gõ dở giữa chừng nên chưa rõ ý
+T01501,tu_hoi,giai_thich_khai_niem,Tự hỏi tình huống kỹ thuật khi hệ thống gặp sự cố
+T01504,hoi_sau,giai_thich_khai_niem,Báo chưa hiểu và hỏi lại trình tự thực thi
+T01505,neu_y_rieng,giai_thich_khai_niem,Phản biện bằng giả định riêng dựa trên hiểu biết trước
+T01509,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01511,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01512,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01522,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01523,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01541,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu hỏi
+T01552,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01553,tu_hoi,hoi_bai_tap_va_quiz,Tự hỏi về các lựa chọn khi đang làm lab
+T01560,tu_hoi,giai_thich_khai_niem,Chuyển sang hỏi một khái niệm khác hoàn toàn
+T01575,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu hỏi
+T01584,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01604,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01614,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01615,bam_nut,giai_thich_khai_niem,Bấm nút lặp lại yêu cầu giải thích đoạn giảng
+T01623,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01626,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng mới
+T01628,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng
+T01631,tu_hoi,giai_thich_khai_niem,Hỏi mới về cách phát hiện sự cố thực tế
+T01645,tu_hoi,giai_thich_khai_niem,Hỏi so sánh hai khái niệm tâm lý học
+T01652,neu_y_rieng,hoi_bai_tap_va_quiz,Đưa góc nhìn khác cho tình huống bạn học AI
+T01661,neu_y_rieng,hoi_bai_tap_va_quiz,Nêu lý do trả lời thắc mắc bạn học AI
+T01667,tu_hoi,giai_thich_khai_niem,Hỏi lặp lại câu cũ về các loại chỉ số
+T01668,hoi_sau,giai_thich_khai_niem,Hỏi tiếp cách đo lường cho chủ đề vừa nêu
+T01670,dap_ngan,hoi_bai_tap_va_quiz,Đáp ngắn theo câu hỏi tình huống bạn học AI
+T01671,tu_hoi,giai_thich_khai_niem,Hỏi định nghĩa một khái niệm mới trong bài
+T01672,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng
+T01673,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích về số lượng vết đọc
+T01674,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích về gom nhóm kiểu lỗi
+T01680,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm giao thức mới
+T01685,tu_hoi,giai_thich_khai_niem,Hỏi mới về các giai đoạn phát triển sản phẩm
+T01707,tu_hoi,giai_thich_khai_niem,Tự hỏi cơ chế tính toán ma trận nhầm lẫn
+T01711,bam_nut,giai_thich_khai_niem,Chép nguyên câu gợi ý bài giảng về giao thức
+T01717,tu_hoi,giai_thich_khai_niem,Hỏi nghĩa thuật ngữ chuyên ngành dù gõ nhầm chữ
+T01724,neu_y_rieng,hoi_bai_tap_va_quiz,Nêu lựa chọn và lý do thắc mắc bài thực hành
+T01729,dap_ngan,hoi_bai_tap_va_quiz,Đáp ngắn gọn cho tình huống của bạn học AI
+T01733,tu_hoi,giai_thich_khai_niem,Hỏi mới về cách đo phạm vi ảnh hưởng
+T01745,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu trắc nghiệm
+T01756,bam_nut,giai_thich_khai_niem,Chép nguyên câu gợi ý bài giảng về phân tích
+T01762,bam_nut,giai_thich_khai_niem,Bấm nút giải thích đoạn bài giảng về đánh giá
+T01766,neu_y_rieng,hoi_bai_tap_va_quiz,So sánh và nêu lý do cho tình huống bạn AI
+T01767,coc_loc,giao_tiep_xa_giao,Gõ một ký tự đơn lẻ không rõ ngữ cảnh
+T01779,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích vị trí các công cụ
+T01791,bam_nut,giai_thich_khai_niem,Bấm nút giải thích khái niệm trong cơ chế chú ý
+T01792,bam_nut,giai_thich_khai_niem,Bấm nút hỏi so sánh hai biến thể chú ý
+T01800,bam_nut,giai_thich_khai_niem,Bấm nút hỏi so sánh hai loại tác tử
+T01812,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích hai kỹ thuật điều phối
+T01818,bam_nut,giai_thich_khai_niem,Bấm nút giải thích cách dựng kế hoạch đánh giá
+T01830,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích cách chọn ví dụ động
+T01831,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích hai kỹ thuật suy luận
+T01846,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm lịch sử ngành
+T01848,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích sự chuyển dịch mô hình
+T01857,tu_hoi,giai_thich_khai_niem,Tự hỏi cơ chế tối ưu hóa của công cụ
+T01867,bam_nut,giai_thich_khai_niem,Bấm nút giải thích quy tắc đặt tên công cụ
+T01870,bam_nut,giai_thich_khai_niem,Bấm nút giải thích cách phối hợp gọi công cụ
+T01872,bam_nut,giai_thich_khai_niem,Bấm nút giải thích cấu trúc chỉ dẫn tác tử
+T01884,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa chỉ số dù chưa làm bài
+T01887,bam_nut,giai_thich_khai_niem,Bấm nút giải thích khi nào gọi nhiều công cụ
+T01899,neu_y_rieng,hoi_bai_tap_va_quiz,Giải thích phân biệt điều kiện cho bạn học AI
+T01906,tu_hoi,tom_tat_va_dieu_huong,Yêu cầu hệ thống tóm tắt nội dung đang học
+T01914,tu_hoi,giai_thich_khai_niem,Hỏi định nghĩa thuật ngữ viết tắt trong bài
+T01916,tu_hoi,tom_tat_va_dieu_huong,Xin phương pháp ôn tập lại phần kiến thức sai
+T01917,tu_hoi,hoi_bai_tap_va_quiz,Hỏi lý do đáp án đúng của câu trắc nghiệm
+T01924,tu_hoi,giai_thich_khai_niem,Hỏi ngắn gọn về cách thức thực hiện đánh giá
+T01934,tu_hoi,hoi_bai_tap_va_quiz,Hỏi lại yêu cầu xem đề các câu làm sai
+T01937,tu_hoi,hoi_lop_hoc_va_tinh_nang,Hỏi mô hình ngôn ngữ giảng viên đang sử dụng
+T01948,ngoai_bai,khac,Hỏi thông tin ngày tháng ngoài nội dung khóa học
+T01950,neu_y_rieng,giai_thich_khai_niem,Nêu giả định sinh ảnh kèm so sánh phân loại
+T01952,tu_hoi,tom_tat_va_dieu_huong,Yêu cầu tóm tắt nội dung bài học video
+T01961,tu_hoi,giai_thich_khai_niem,Đổi sang câu hỏi định nghĩa khái niệm mới
+T01969,ngoai_bai,giao_tiep_xa_giao,Lời lẽ xúc phạm không liên quan bài học
+T01972,tu_hoi,giai_thich_khai_niem,Hỏi quy trình triển khai sản phẩm lên đám mây
+T01975,tu_hoi,tom_tat_va_dieu_huong,Hỏi nội dung giảng tại mốc thời gian cụ thể
+T01980,tu_hoi,giai_thich_khai_niem,Chuyển chủ đề mới hỏi khái niệm học máy
+T01990,bam_nut,giai_thich_khai_niem,Dùng mẫu bấm nút giải thích đoạn bài giảng
+T01997,tu_hoi,giai_thich_khai_niem,Đổi sang hỏi cách tính chỉ số trên ví dụ
+T02000,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi lý do làm sai câu trắc nghiệm
+T02004,tu_hoi,hoi_lop_hoc_va_tinh_nang,Hỏi chủ đề lịch học buổi tiếp theo
+T02023,tu_hoi,tom_tat_va_dieu_huong,Hỏi lại yêu cầu liên hệ giữa các bài
+T02032,tu_hoi,giai_thich_khai_niem,Hỏi xác nhận cơ chế toán học của mô hình
+T02035,tu_hoi,giai_thich_khai_niem,Hỏi lại khái niệm kiến trúc của hai mô hình
+T02036,tu_hoi,giai_thich_khai_niem,Hỏi lại kiến thức chung về kiến trúc mô hình
+T02043,tu_hoi,giai_thich_khai_niem,Hỏi định nghĩa hai thuật ngữ kỹ thuật cơ bản
+T02044,tu_hoi,tom_tat_va_dieu_huong,Chuyển sang yêu cầu tóm tắt ngắn bài học
+T02050,tu_hoi,hoi_lop_hoc_va_tinh_nang,Hỏi tra cứu mã kiến thức hệ thống Preclass
+T02052,tu_hoi,tom_tat_va_dieu_huong,Tìm vị trí phần giảng tương ứng câu hỏi
+T02079,bam_nut,giai_thich_khai_niem,Bấm nút giải thích nội dung lý thuyết bài giảng
+T02081,coc_loc,giao_tiep_xa_giao,Chào hỏi ngắn một từ khi bắt đầu
+T02086,hoi_sau,tom_tat_va_dieu_huong,Nối tiếp tin trước nhờ mở đoạn bài giảng
+T02088,hoi_sau,giai_thich_khai_niem,Hỏi đào sâu chi tiết từ lời giải thích trước
+T02090,tu_hoi,giai_thich_khai_niem,Tự gõ câu hỏi định nghĩa một khái niệm
+T02098,bam_nut,giai_thich_khai_niem,Bấm nút giải thích tính năng dự phòng trong bài
+T02099,tu_hoi,giai_thich_khai_niem,Hỏi định nghĩa một chỉ số đánh giá kỹ thuật
+T02104,hoi_sau,tom_tat_va_dieu_huong,Nối tiếp câu sai tìm vị trí bài giảng
+T02110,tu_hoi,giai_thich_khai_niem,Đặt câu hỏi mới về cơ chế mô hình
+T02111,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi nguyên nhân sai câu trắc nghiệm
+T02112,bam_nut,hoi_bai_tap_va_quiz,Bấm nút hỏi nguyên nhân sai câu trắc nghiệm
+T02119,coc_loc,giao_tiep_xa_giao,Phản hồi ngắn báo đã nắm được nội dung
+T02129,tu_hoi,giai_thich_khai_niem,Hỏi lý do bối cảnh phát triển công nghệ hiện nay
+T02133,tu_hoi,hoi_lop_hoc_va_tinh_nang,Hỏi thông tin mô hình trợ giảng AI đang dùng
+T02141,tu_hoi,hoi_lop_hoc_va_tinh_nang,Nhờ trợ giảng hỗ trợ tương tác với giảng viên
+T02146,tu_hoi,giai_thich_khai_niem,Hỏi định nghĩa ngắn về một giao thức
+T02150,bam_nut,giai_thich_khai_niem,Bấm nút giải thích khái niệm mới trong bài
+T02151,bam_nut,giai_thich_khai_niem,Bấm nút giải thích nội dung đánh giá sản phẩm
+T02152,bam_nut,giai_thich_khai_niem,Bấm nút hỏi so sánh các cấp độ trong bài
+T02157,tu_hoi,giai_thich_khai_niem,Hỏi so sánh cơ chế mới trong cùng chuyên đề
+T02165,tu_hoi,giai_thich_khai_niem,Hỏi cơ chế mới và lý do khi huấn luyện
+T02169,hoi_sau,hoi_bai_tap_va_quiz,Hỏi tiếp nguyên nhân liên quan câu trắc nghiệm sai
+T02176,bam_nut,giai_thich_khai_niem,Bấm nút hỏi điểm khác biệt giữa hai giao thức
+T02180,bam_nut,giai_thich_khai_niem,Bấm nút hỏi so sánh hai phương pháp suy luận
+T02182,bam_nut,giai_thich_khai_niem,Bấm nút hỏi cách thiết kế chỉ dẫn hệ thống
+T02193,tu_hoi,giai_thich_khai_niem,Chuyển sang hỏi công cụ và tính năng khác
+T02196,neu_y_rieng,hoi_bai_tap_va_quiz,Đưa đáp án bài tập kèm lý do tính toán
+T02200,dap_ngan,hoi_bai_tap_va_quiz,Trả lời ngắn câu hỏi tình huống bạn học
+T02201,tu_hoi,giai_thich_khai_niem,Chuyển sang hỏi định nghĩa chỉ số kỹ thuật mới
+T02205,hoi_sau,giai_thich_khai_niem,Xác nhận tiếp bản chất vấn đề vừa hỏi
+T02207,tu_hoi,giai_thich_khai_niem,Hỏi so sánh hai phương pháp triển khai khác nhau
